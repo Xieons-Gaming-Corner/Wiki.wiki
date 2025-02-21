@@ -7,6 +7,7 @@ Welcome to the Xieon's Gaming Corner Public Wiki -
 This wiki seeks to serve as a knowledge base, and a central hub, for all public XGC User information compiled from the various different platforms that XGC operates on, or the different projects such as our bots worked on/created by XGC. The sidebar(s) to the right have a list of our various platforms, as well as list of the wiki pages currently available. 
 
 This wiki is currently under progress - 
+Page url``https://github.com/Xieons-Gaming-Corner/Wiki/wiki``
 
 If you have any questions you should always check in the community [Discord](https://discord.gg/Xieon) to make sure that the information you have is the most up to date information, since XGC is constantly evolving, adding new features, removing old features, and trying to make the entire experience a constantly improving experience for the users of XGC.  You can reach XGC staff the quickest through a [Discord Support Ticket](https://discord.com/channels/829181609156411463/1155134797002330223)
 
