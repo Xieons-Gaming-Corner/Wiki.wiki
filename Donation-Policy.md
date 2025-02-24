@@ -1,7 +1,4 @@
-# XGC's Donation Policy 
-This text is lifted from XGC's Privacy Policy for use of Discord Apps - 
-
-## A) Donation Policy
+## A. Donation Policy
 
 ### A.1 Non-Refundable Donations
 All donations made to XGC are **non-refundable**. Donations are considered voluntary contributions to support XGC, with no promise of goods or services in exchange unless otherwise explicitly stated. Once a donation is made, there is no obligation on XGC's part to provide any material or non-material compensation, though we may offer gifts or perks at our discretion.
@@ -19,17 +16,34 @@ For **donations**, the funds given are non-refundable. If a user seeks to revers
 
 ### A.4 Chargeback and Dispute Handling Fees
 In the event of a chargeback, cancelled donation, or any refund action taken by a third-party payment processor, XGC will charge the user the following fees:
+
 - **Chargeback/Refund Fees**: Any fees or penalties imposed by the payment processors will be passed onto the user.
 - **Administrative Fees**: XGC will charge an hourly rate of **$100 per hour**, prorated by the minute, for any time spent dealing with issues related to chargebacks, disputes, or cancelled donations. This includes time spent:
-  - Corresponding with third parties on the user’s behalf (e.g., payment processors).
-  - Interacting with individuals or entities seeking a refund, including friends, associates, or legal counsel representing the user.
+  - Corresponding with **third parties** (e.g., payment processors).
+  - Interacting with individuals or entities seeking a refund, including **friends, associates**, or **legal counsel** representing the user.
+  - Resolving disputes or misunderstandings that involve individuals acting on the user’s behalf, either intentionally or unintentionally.
 
-For example, if a donor receives a **premium membership** after a donation and later falsely claims the circumstances surrounding the donation in order to seek a refund, any related time spent dealing with the situation will incur the hourly charge. This includes any communication with individuals working on behalf of the user (such as legal counsel).
+### A.5 False Information and Defamation
+XGC considers the intentional falsification of information related to donations as **defamation**. If a user provides false information to any third party—including but not limited to tax authorities, law enforcement, or any other individuals or entities—about a donation, it will be viewed as a serious legal matter.
 
-### A.5 No Refunds for Gifted Memberships or Perks
+- **Defamatory Statements**: Providing false information about XGC or its donation policies to any external parties (including tax authorities, law enforcement, or other third parties) may expose the individual to legal liability for defamation.
+- **Retaliatory Actions**: If XGC determines that false or defamatory statements have been made about the organization or its policies, XGC reserves the right to:
+  - Pursue legal action against the individual making the false claims.
+  - Suspend or permanently ban the individual from participating in any XGC activities, platforms, or communities.
+  - Seek compensation for damages caused by the defamation, including any legal costs incurred.
+
+XGC takes these matters seriously and will take all necessary steps to protect the integrity of its services and its reputation in the community.
+
+### A.6 No Refunds for Gifted Memberships or Perks
 If a user is gifted a premium membership, perk, or other benefits as a result of a donation and is dissatisfied, they are **not entitled to a refund**. The gifting of such benefits is an appreciation gesture, not an entitlement.
 
 XGC reserves the right to refuse or cancel any donations, and all donations are subject to review and final decision by XGC.
 
 ## B. Legal Compliance
 XGC will comply with all legal obligations, and donations are subject to the legal terms set forth in this policy. Users agree to adhere to these terms and accept full responsibility for any chargeback or refund actions they initiate or that are taken on their behalf.
+
+---
+**Version History**:  
+- Updated: [02/24/2025]  
+- Changes: Added detailed Donation Policy, Chargeback Handling procedures, and Defamation clause.
+- Author: XGC Administrative Staff 
