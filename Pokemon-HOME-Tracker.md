@@ -1,7 +1,13 @@
 
-## In-Depth Explanation of Pokémon Home Trackers
+# Explanation of Pokémon Home Trackers
 
 The Pokémon Home Tracker (or simply "Home Tracker") was introduced with the later generations of the Pokémon games, particularly during Generation 9, to maintain a unique ID across Pokémon transferred between games and the Pokémon Home service. This unique ID is used to track Pokémon throughout its lifecycle across different platforms, allowing the Pokémon Company and Game Freak to maintain consistent records of each Pokémon's journey.
+
+## Previous Exploit Patch (SHINY MELOETTA ✨✨)
+> * Shiny Meloetta from Home - Zero'd Out Tracker - Send to ``home`` from ``Scarlet/Violet``) 
+> * Summary:
+> *  ```Previously Shiny Meloetta without a home tracker could be moved into home from Pokemon Scarlet/Violet. This is no longer the case, and trying to will cause an error sending you back to the main menu.```
+
 
 ### Understanding the Role of the Home Tracker
 
@@ -50,11 +56,9 @@ To minimize risks of tracking and enforcement, it’s advisable to **clear the H
 
 ### Summary
 
-Here’s a concise recommendation based on your situation:
-
-If you intend to distribute Pokémon while minimizing the risk of being tracked, it’s safest to clear the Pokémon Home Tracker. This prevents Pokémon from being associated back to your Pokémon Home account.
-
-While this method confines the Pokémon to the Generation 9 games (preventing future imports into Pokémon Home), it also reduces the chances of triggering duplicate ID flags or potential penalties related to distributed copies. Always consider Nintendo’s and Game Freak’s terms of service when distributing Pokémon to avoid any potential enforcement actions.
+> * If you intend to distribute Pokémon while minimizing the risk of being tracked, it’s safest to clear the Pokémon Home Tracker. This prevents Pokémon from being associated back to your Pokémon Home account.
+> * * Don't mass distribute your own Pokemon if possible, and use a different source to obtain one. 
+> * While this method confines the Pokémon to the Generation 9 games (preventing future imports into Pokémon Home), it also reduces the chances of triggering duplicate ID flags or potential penalties related to distributed copies. Always consider Nintendo’s and Game Freak’s terms of service when distributing Pokémon to avoid any potential enforcement actions.
 
 
 ### Example
@@ -66,5 +70,8 @@ While this method confines the Pokémon to the Generation 9 games (preventing fu
 # UPDATES/EXPLOITS:
 
 ## Patched Exploits
+Patched Exploit #1: Summary: 
+```Previously Shiny Meloetta without a home tracker could be moved into home from Pokemon Scarlet/Violet. This is no longer the case, and trying to will cause an error sending you back to the main menu.```
+
 These exploits were once working in regards to the Home Tracker, and legality, however, have since been patched/no longer working/yield illegal/unfavorable results. If you've used one of these in the past, or gotten any Pokemon from XGC that involve these - you can always contact XGC staff via a [Support Ticket] in our [Community Discord Server](https://discord.gg/Xieon) 
 > * [Patched Home Tracker Exploit #1](https://github.com/Xieons-Gaming-Corner/public_records/blob/main/documentation/patched_exploits/readme.md)
