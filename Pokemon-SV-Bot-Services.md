@@ -11,6 +11,11 @@ When a user interacts with the dropdown, the bot will:
 2. Allow users to select a Pokémon, returning the raid seed value tied to that choice.
 3. Display the selected Pokémon's name with the appropriate emoji (for "Teeny" or "Jumbo").
 - - The emoji codes are hard coded in and are Discord App Specific. Using this code for another Discord App will require updating the emoji's in the source code. 
+### Visual Use Example
+1. ![image](https://github.com/user-attachments/assets/0900bd4f-56da-4344-a819-b249d491f7e8)
+2. ![image](https://github.com/user-attachments/assets/d242d4d7-5ee7-4d43-b3af-d7a45237b130)
+3. ![image](https://github.com/user-attachments/assets/879e3cf0-01b1-4405-a2f5-501dadf13805)
+
 
 ## Sorting Logic
 - **Teeny Pokémon**: Sorted alphabetically by the word following "Teeny".
