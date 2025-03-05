@@ -31,19 +31,19 @@ When a user interacts with the dropdown, the bot will:
 - **Dedenne (Star 4)**
 
 
-# Integration For Developers or Bot Owners 
+## Integration For Developers or Bot Owners 
 
-## Permissions
-Ensure the bot has the following permissions:
+### Permissions
+Ensure the bot has the #permissions:
 - **Manage Messages** (if needed for interaction responses)
 - **Read Messages** and **Send Messages**
 - **Use Slash Commands**
 
-## 
+### 
 To enable this command:
 1. Add the python module for ``RAID_CODE_REQUESTS`` to your Python Discord Bot
 2. Ensure intents for **message content** and **members** are enabled.
 
-## Notes
+### Notes
 - The sorting logic prioritizes "Teeny " and "Jumbo " entries first.
 - If more categories are needed, the `sort_priority()` function can be extended.
