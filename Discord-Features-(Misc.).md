@@ -8,3 +8,11 @@ In the channel [``welcomes and cheers``](https://discord.com/channels/8291816091
 You can leave the user blank and it will return you own rank, or you can select/ping a user to see their rank - please be respectful and don't use the ``%rank @user`` but ``/rank {user}`` and select the user from the dropdown list to avoid pinging other users. 
 
 ![image](https://github.com/user-attachments/assets/87f2e474-87e1-418d-b3fc-28f6081987e3)
+
+# Pokemon Bots Self Service:
+
+# Ping-or-Die
+
+# YuGiOH and Pokemon TCG Bots
+
+
