@@ -16,7 +16,7 @@
 >   - +10% damage if Rayquaza is your Best Buddy.  
 > - **Mega Boost:**  
 >   - Allies using **Dragon** or **Flying** types gain an attack boost from your Mega.  
-### :pushpin: **Final Tips**
+### **Final Tips**
 > - **Yes, you can solo Mega Absol** using this strategy.  
 > - **Max Revives** are your best option to minimize downtime.  
 > - Dodge key charge moves to extend each life.  
