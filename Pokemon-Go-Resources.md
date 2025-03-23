@@ -1,8 +1,3 @@
-# Pokemon Go Resources
-
-## Strategies:
-
-### Mega Absol Solo Raid Strategy
 ## :dragon: **Mega Absol Solo Strategy with Mega Rayquaza**
 > Soloing **Mega Absol** using a **Max Level Mega Rayquaza** is ambitious but possible using a revive-and-reenter strategy. Here's how to optimize your battle:
 ### ⏱ **Time Management**
