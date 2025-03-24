@@ -18,5 +18,3 @@ These ratios don’t directly affect the *overall encounter rate* of the species
 
 **Why This Happens**  
 The gender ratio is part of the Pokémon’s internal data and has been consistent since Generation II (when gender was introduced). It’s not tied to location-specific encounter rates but rather to the species itself. The 25%/75% split is a deliberate design choice by Game Freak, often to balance gameplay (e.g., making females rarer for breeding) or to match a Pokémon’s concept.
-
-If you’re thinking of a specific Pokémon or game where you’ve noticed this split, let me know, and I can confirm its exact ratio! Otherwise, yes, 25%/75% is a common and standard gender split for many species across the series.
