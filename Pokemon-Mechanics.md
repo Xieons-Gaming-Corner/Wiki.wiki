@@ -1,3 +1,4 @@
+# Spawn Rates
 In Pokémon games, while many wild Pokémon have an equal 50% chance of being male or female, specific species are programmed with skewed gender ratios to reflect their lore, rarity, or design. A 25%/75% split (or its reverse, 75%/25%) is one of the standard ratios used in the series. Here’s how it works:
 
 **Common Gender Ratios in Pokémon**  
