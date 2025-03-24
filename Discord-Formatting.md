@@ -125,14 +125,6 @@ For example, the date is the **XGC 2 Year Anniversary** – The Unix Epoch Times
 
 # Other Discord Formatting
 
-## Emoji's (Bot Emoji's)
-```ruby
-- `:emoji_name:`                   ❌ Plain text, doesn't auto-convert
-- `<:emoji_name:emoji_id>`         ✅ Static emoji from server/bot
-- `<a:emoji_name:emoji_id>`        ✅ Animated emoji from server/bot
-- **ID deleted/changed?**          ❌ Embed breaks with old ID
-- **Same name emoji upload**       ❌ Old embed still points to old ID
-- **Cross-server emoji**           ✅ If bot has Use External Emojis permission```
 
 ## Channels & Roles / Browse Channels: 
 How to link to browse channels & channels and roles. When using Discord client type the open and closing backticks "``" then, move two spaces over so you're in the middle of the four backticks, and type it out to avoid it automatically turning into a Discord Native Link when the last ``>`` is typed. 
@@ -145,3 +137,12 @@ How to link to browse channels & channels and roles. When using Discord client t
 How to link to browse channels & channels and roles. When using Discord client type the open and closing backticks "``" then, move two spaces over so you're in the middle of the four backticks, and type it out to avoid it automatically turning into a Discord Native Link when the last ``>`` is typed. 
 > * ``<id:browsse>`` 
 > * ``<id:customize``
+
+## Emoji's (Bot Emoji's)
+```ruby
+- `:emoji_name:`                   ❌ Plain text, doesn't auto-convert
+- `<:emoji_name:emoji_id>`         ✅ Static emoji from server/bot
+- `<a:emoji_name:emoji_id>`        ✅ Animated emoji from server/bot
+- **ID deleted/changed?**          ❌ Embed breaks with old ID
+- **Same name emoji upload**       ❌ Old embed still points to old ID
+- **Cross-server emoji**           ✅ If bot has Use External Emojis permission```
