@@ -1,7 +1,6 @@
-# Pokemon Legends ZA Services
 Xieon's Gaming Corner will be working on Legends ZA when it comes out, and plans to continue the Pokemon Projects we're working on, and with. 
 
-# Pokemon Legends ZA Leaked Information 
+## Pokemon Legends ZA Leaked Information 
 SPOILER WARNING: 
 <details>
 <summary>New Mega Evolutions (Leaks)</summary>
