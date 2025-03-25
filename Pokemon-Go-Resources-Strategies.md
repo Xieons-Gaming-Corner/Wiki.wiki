@@ -1,4 +1,5 @@
 ##  **Mega Absol Solo Strategy with Mega Rayquaza**
+ This strategy was proven to be effective: See [Exanple](https://www.youtube.com/shorts/dW1hM326vgM)
 > Soloing **Mega Absol** using a **Max Level Mega Rayquaza** is ambitious but possible using a revive-and-reenter strategy. Here's how to optimize your battle:
 ### **Time Management**
 > - Expect to spend **10-15 seconds** per cycle reviving and re-entering.  
