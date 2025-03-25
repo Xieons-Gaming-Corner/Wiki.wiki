@@ -1,6 +1,6 @@
 # Discord Users ``/RAID_CODE_REQUEST``
-A command that when used in the specified channel(s) in the Xieon's Gaming Corner server that provides the user with a drop down list of Pokemon to select, and will return a raid seed to use for "Self Service Raid Requests" such that you can run the command for a raid whenever you're available since we try to maintain as close to a 24/7 bot uptime as we can. 
-
+> * This command is specifically enabled for all users of the Discord to use as a slash command in [this channel](https://discord.com/channels/829181609156411463/1284690885224955904)
+> * A command that when used in the specified channel(s) in the Xieon's Gaming Corner server that provides the user with a drop down list of Pokemon to select, and will return a raid seed to use for ["Self Service Raid Requests"](https://discord.com/channels/829181609156411463/1284690885224955904) such that you can run the command for a raid whenever you're available since we try to maintain as close to a 24/7 bot uptime as we can. 
 
 ## Overview
 This command is dropdown menu that when called allows users to select from a list of Pokémon. The options are sorted so that Pokémon with "Teeny" and "Jumbo" prefixes appear at the top, followed by all other Pokémon in alphabetical order.
@@ -43,7 +43,7 @@ Ensure the bot has the #permissions:
 - **Manage Messages** (if needed for interaction responses)
 - **Read Messages** and **Send Messages**
 - **Use Slash Commands**
-
+Ensure that users are allowed to call the slash command in the appropriate channels. 
 ### 
 To enable this command:
 1. Add the python module for ``RAID_CODE_REQUESTS`` to your Python Discord Bot
