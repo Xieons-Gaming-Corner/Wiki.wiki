@@ -22,3 +22,4 @@ If you have any questions you should always check in the community [Discord](htt
 - [![Twitch](https://img.shields.io/badge/Twitch_Bot-SusSpore-red?style=for-the-badge&logo=twitch)](https://www.twitch.tv/SusSpore)
 - [![Discord](https://img.shields.io/badge/Discord_Bot-Aizen_Suske_XGC_BOT-red?style=for-the-badge&logo=discord)](https://discord.com/discovery/applications/1105710749545926676/store)
 - [![Discord](https://img.shields.io/badge/Discord_Bot-Project_Phoenix-red?style=for-the-badge&logo=discord)](https://discord.com/discovery/applications/1283043896334618667/store)
+- [![Discord](https://img.shields.io/badge/Discord_Bot-Xieons_Gaming_Corner-red?style=for-the-badge&logo=discord)](https://discord.gg/xieon)
