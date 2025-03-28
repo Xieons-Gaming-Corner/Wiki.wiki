@@ -1,0 +1,11 @@
+## Cheating, Sportsmanship, and Fair Play at Xieon's Gaming Corner
+***
+> At Xieon's Gaming Corner (XGC), we are passionate about fostering a community rooted in fair play, sportsmanship, and integrity, especially within Pokémon gaming. We recognize that our organization provides members with Pokémon generated through third-party tools—a practice some may view as "cheating." However, we see this as a means to enhance accessibility and creativity, not to undermine competition. Simultaneously, we are unwavering in our commitment to ethical gameplay and transparency.
+
+> We strongly oppose cheating tactics like glitches, modified software/hardware, or third-party devices in competitive settings. For us, fair play means honesty: if you use generated Pokémon or non-standard methods, you must disclose this to your opponent upfront. This transparency allows all players to agree on the terms of engagement, ensuring a respectful and enjoyable experience.
+
+> XGC generates Pokémon internally for specific purposes—such as content creation or showcasing early models—but we strictly prohibit distributing illegal Pokémon for competitive use outside our community. We discourage members from using Pokémon obtained via our trade bots in official tournaments, as this conflicts with our respect for existing rules and the spirit of fair competition.
+
+> We believe the current Pokémon tournament structure is outdated, favoring those with access to past games or exclusive Pokémon over pure skill. We advocate for a system more akin to Pokémon Showdown, where any trainer can build any team, leveling the playing field and making tournaments a true test of strategy and talent. Until such changes are adopted, we uphold the integrity of existing regulations while pushing for a fairer future.
+
+> In essence, XGC blends innovation with integrity. We provide tools to empower our members, but we prioritize sportsmanship, transparency, and respect in all gaming interactions, striving to create a community where competition thrives responsibly.
