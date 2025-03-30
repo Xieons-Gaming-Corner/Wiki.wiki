@@ -1,4 +1,3 @@
-```markdown
 # **🐍 Python Constant Conventions**
 
 **What Are Constants?**  
@@ -28,4 +27,4 @@ Constants in Python are variables meant to stay unchanged during execution. Unli
 ```python
 SERVER_ID = 829181609156411463      # Xieon's Gaming Corner server ID
 XIEON_DUID = 745733120510394466     # Xieon's Discord ID
-LOG_CHANNEL_ID = 1346650662418645023# XGC Bot Logs channel ID
+LOG_CHANNEL_ID = 1346650662418645023# XGC Bot Logs channel ID```
