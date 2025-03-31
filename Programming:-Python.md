@@ -1,5 +1,5 @@
 
-# Synchronous vs. Asynchronous Commands
+# 🐍 Synchronous vs. Asynchronous Commands
 
 - **Synchronous Commands**:
   - **Definition**: Run one at a time, blocking execution until complete.
