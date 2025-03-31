@@ -1,4 +1,4 @@
-# Discord Embed Formatting & Syntax with Python
+# Discord Embeds (Python)
 
 ```python
 embed = discord.Embed(
