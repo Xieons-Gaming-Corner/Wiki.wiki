@@ -9,22 +9,24 @@
 > * :battery: = No Major Issue - Switch Needs to Charge before Going LIve
 > * :orange_circle: = Bot is running on Scarlet Version of SV
 > * :purple_circle: = Bot is running on Violet Version of SV
+> * 🔵 = developer working on project 
 # ___Bot Services Channels: (Going to the channel will give you the latest updates from staff regarding this service)___
-> * https://discord.com/channels/829181609156411463/1278916179129536543
-> * https://discord.com/channels/829181609156411463/1278916097764102177
-> * https://discord.com/channels/829181609156411463/1278920624110174208
-> * https://discord.com/channels/829181609156411463/1278916723235622912
-> * https://discord.com/channels/829181609156411463/1280349390547980308
+![image](https://github.com/user-attachments/assets/9a6b1e3b-873b-4c8e-bcc4-234fe90bf9bb)
+
 # ___XGC SOCIAL MEDIA:___
-> * https://discord.com/channels/829181609156411463/1264482717895229471  - One Post by a Human per New Published Stream/Video by XGC
-> * https://discord.com/channels/829181609156411463/1088664107789586486 - Multiple Bot Spam about new videos/Streams
-> * [Xieon's Gaming Corner on TikTok](https://tiktok.com/XieonsGamingCorner)
-> * [Xieon's Gaming Corner Twitch Channel - Live Streams of Raids/Cod/Halo](https://twitch.tv/Xieon)
-> * [Xieon Gaming on YouTube - VOD's of Livestreams - Pokemon Go Livestreams - YouTube Shorts](https://youtube.com/@XieonGaming)
-> * [Xieon Gaming on X/Twitter](http://x.com/XieonGaming)
->  * [Watch Anime Here](https://discord.com/channels/829181609156411463/829181609608871997)
-> * XGC Top Level Domain Website - https://xieon.xyz
-> * Xieon's Gaming Corner Discord Vanity URL Invite - All are welcome to join please share invites to our community with others: https://discord.gg/Xieon
+- [![YouTube](https://img.shields.io/badge/YouTube-XieonGaming-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@XieonGaming)
+- [![Twitter](https://img.shields.io/badge/Twitter-XieonGaming-blue?style=for-the-badge&logo=twitter)](https://twitter.com/XieonGaming)
+- [![Instagram](https://img.shields.io/badge/Instagram-XieonsGamingCorner-purple?style=for-the-badge&logo=instagram)](https://www.instagram.com/xieonsgamingcorner)
+- [![Discord](https://img.shields.io/badge/Discord-discord.gg/Xieon-blue?style=for-the-badge&logo=discord)](https://discord.gg/Xieon)
+- [![Twitch](https://img.shields.io/badge/Twitch-Xieon-purple?style=for-the-badge&logo=twitch)](https://www.twitch.tv/xieon)
+- [![Kick](https://img.shields.io/badge/Kick-Xieon-green?style=for-the-badge&logo=kick)](https://kick.com/Xieon)
+- [![TikTok](https://img.shields.io/badge/TikTok-XieonGaming-black?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@xieonsgamingcorner)
+- [![Twitch](https://img.shields.io/badge/Twitch_Bot-SusSpore-red?style=for-the-badge&logo=twitch)](https://www.twitch.tv/SusSpore)
+- [![Discord](https://img.shields.io/badge/Discord_Bot-Aizen_Suske_XGC_BOT-red?style=for-the-badge&logo=discord)](https://discord.com/discovery/applications/1105710749545926676/store)
+- [![Discord](https://img.shields.io/badge/Discord_Bot-Project_Phoenix-red?style=for-the-badge&logo=discord)](https://discord.com/discovery/applications/1283043896334618667/store)
+- [![Github](https://img.shields.io/badge/Github-Xieons_Gaming_Corner-grey?style=for-the-badge&logo=github)](https://github.com/xieons-gaming-corner)
+- [![XGC Wiki](https://img.shields.io/badge/Wiki-XGC_on_Github-grey?style=for-the-badge&logo=github)](https://github.com/Xieons-Gaming-Corner/Wiki)
+
 # __FAST TRAVEL:__
 > * [Pokemon Raid Discussion](https://discord.com/channels/829181609156411463/1079368882059497594)  https://discord.com/channels/829181609156411463/1249012951252340851/1249014457745670155
 > * [Self Service SV Raid Requests](https://discord.com/channels/829181609156411463/1284690885224955904) **https://discord.com/channels/829181609156411463/1284690885224955904**
