@@ -1,3 +1,21 @@
+
+# Synchronous vs. Asynchronous Commands
+
+- **Synchronous Commands**:
+  - **Definition**: Run one at a time, blocking execution until complete.
+  - **Behavior**: Halts the bot, waiting for the task (e.g., `time.sleep(5)` blocks 5 seconds).
+  - **Pros**: Simple, predictable order.
+  - **Cons**: Freezes bot during delays, unresponsive to other events.
+  - **Example**: `ctx.send("Pong!")` after `time.sleep(5)` delays all bot actions.
+
+- **Asynchronous Commands**:
+  - **Definition**: Run concurrently, non-blocking, using `async`/`await`.
+  - **Behavior**: Pauses only the current task (e.g., `await asyncio.sleep(5)`), letting the bot handle other events.
+  - **Pros**: Keeps bot responsive, ideal for multi-user tasks.
+  - **Cons**: More complex syntax.
+  - **Example**: `await ctx.send("Pong!")` after `await asyncio.sleep(5)` allows other actions during wait.
+
+- **In XGCC Bot**: Uses async (e.g., `await asyncio.sleep(5)` in `on_message`), ensuring no blocking during 5-second delays for `<<`/`>>` messages.
 # **🐍 Python Constant Conventions**
 
 **What Are Constants?**  
