@@ -39,8 +39,7 @@ Constants in Python are variables meant to stay unchanged during execution. Unli
 
 **Why It Matters:**  
 - Readability: `SERVER_ID` screams "constant" vs. `server_id`.  
-- Teamwork: Consistent naming helps others (or future you) maintain code like `XGCC_Slim_GrokRefactor_V1.py`.
-
+- Teamwork: Consistent naming helps others (or future you) maintain code like ``XGCC.py``
 **Example (XGC Bot):**  
 ```python
 SERVER_ID = 123123123               # Xieon's Gaming Corner server ID
