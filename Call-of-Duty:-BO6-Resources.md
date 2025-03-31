@@ -1,4 +1,6 @@
 # Zombie Weapon Camo Challenge Checklist 
+If you want to use this, you can [download](https://github.com/Xieons-Gaming-Corner/Wiki/blob/main/bo6_weaponchart.txt) a ``.txt`` file - copy/paste the contents into a markdown editor - tables are not supported in Discord, and will break the formatting.
+
 ## Assault Rifles: 
 | Weapon       | Military Camos (9)                | Special Camos (2) | Gold (MP)                | Opal (Zombies)           | Progress up to: |
 |--------------|-----------------------------------|-------------------|--------------------------|--------------------------|---------------|
