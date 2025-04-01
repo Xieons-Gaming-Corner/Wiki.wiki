@@ -27,7 +27,6 @@
   - Red x1
 
 #### 2. Pikachu ex Deck
-> * ![](https://github.com/Xieons-Gaming-Corner/Wiki/blob/main/pokemon_tcgp/images/EX_Decks/Pikachu_EX.png?raw=true)
 > * ![image](https://github.com/user-attachments/assets/8c662bf9-bda8-425d-96b6-f35b70b7f30a)
 > * ![image](https://github.com/user-attachments/assets/b3bb6d30-45bb-4a85-b51f-636d7db85031)
 
