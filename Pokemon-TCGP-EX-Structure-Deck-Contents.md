@@ -1,6 +1,6 @@
 ### Shining Revelry EX Structure Decks - In-Game Deck List Images
 
-Below are the in-game deck list images for the Shining Revelry EX Structure Decks, along with the full Pokémon and Trainer card contents as reported. Verify these against your game before using your one-per-player EX deck ticket. For full deck details and strategies (which may contain errors), see the separate [Shining Revelry EX Structure Decks](#) page.
+Below are the in-game deck list images for the Shining Revelry EX Structure Decks, along with the full Pokémon and Trainer card contents as reported. Verify these against your game before using your one-per-player EX deck ticket. For full deck details and strategies (which may contain errors), see the separate wiki page located [here](https://github.com/Xieons-Gaming-Corner/Wiki/wiki/Pokemon-TCG-Pocket-Resources:-EX-Structure-Decks-from-Shining-Revelry:#shining-revelry-ex-structure-decks---pok%C3%A9mon-tcg-pocket)
 
 #### 1. Charizard ex Deck
 > * !
