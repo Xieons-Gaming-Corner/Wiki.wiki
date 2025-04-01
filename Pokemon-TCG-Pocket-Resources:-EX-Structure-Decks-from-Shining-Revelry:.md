@@ -4,9 +4,9 @@
 > * The **Shining Revelry** expansion, released on March 27, 2025, in Pokémon TCG Pocket, introduces nine new EX Structure Decks as part of the EX Starter Deck missions (available until April 26, 2025). Below are the exact 20-card contents for each deck as provided in-game, centered around the nine new Pokémon ex cards from the set. Each deck has 20 cards, a maximum of 2 cards of the same name, at least 10 different card names, and no Energy cards (Energy is generated via the Energy Pile based on deck typings). A description of each featured EX card and a hypothesized strategy for playing the deck are included below its title.
 
 #### 1. Charizard ex Deck
-> * ![](https://private-user-images.githubusercontent.com/109671906/428994501-25746a6c-3c7e-413e-86e3-bb5a6f7f1346.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM1MDU1ODksIm5iZiI6MTc0MzUwNTI4OSwicGF0aCI6Ii8xMDk2NzE5MDYvNDI4OTk0NTAxLTI1NzQ2YTZjLTNjN2UtNDEzZS04NmUzLWJiNWE2ZjdmMTM0Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwNDAxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDQwMVQxMTAxMjlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMjE1ZGFlMDFjM2UzNzkyNjE5ZTkzNmU4ZmVhYjEzNDM2Yzg1MDk5MTM2MTVmNjE4YmE1MDUwY2UxM2U0NDdmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.mDL1j0xQ90g5GV4p8ehWt4hKjC1m-sFeSigbM-Rm2wo)
-![image](https://github.com/user-attachments/assets/4b0954ba-d7fe-436c-b892-c29447c017b7)
-![image](https://github.com/user-attachments/assets/e40c8693-0370-4487-9979-ec3140d4f914)
+> * ![](https://private-user-images.githubusercontent.com/109671906/428994501-25746a6c-3c7e-413e-86e3-bb5a6f7f1346.png?
+> * ![image](https://github.com/user-attachments/assets/4b0954ba-d7fe-436c-b892-c29447c017b7)
+> * ![image](https://github.com/user-attachments/assets/e40c8693-0370-4487-9979-ec3140d4f914)
 
 - **Charizard ex (A2b 008)**: A 4-Diamond Double Rare Stage 2 Fire-type card with 150 HP. Its attack, Terrific Thumping, costs 3 Fire Energy and deals 80 damage, plus an additional 80 damage if you flip heads on a coin toss (160 total on heads). Retreat cost is 2 Energy, with a weakness to Water (2x damage) and no resistance.
 - **Strategy**: Prioritize evolving Charmander to Charizard ex using Poké Ball to fetch Charmeleon, while stalling with Rattata or Paldean Tauros early-game. Build 3 Fire Energy on Charizard ex for Terrific Thumping, aiming for the coin-flip bonus to one-shot EXs (2 Prizes). Use Professor’s Research to dig for evolutions or Cyclizar, whose Speed Boost can accelerate setup. Magmar and Magmortar provide backup Fire damage, and Red refreshes your hand if stalled.
@@ -28,8 +28,8 @@
 
 #### 2. Pikachu ex Deck
 > * ![](https://github.com/Xieons-Gaming-Corner/Wiki/blob/main/pokemon_tcgp/images/EX_Decks/Pikachu_EX.png?raw=true)
-![image](https://github.com/user-attachments/assets/8c662bf9-bda8-425d-96b6-f35b70b7f30a)
-![image](https://github.com/user-attachments/assets/b3bb6d30-45bb-4a85-b51f-636d7db85031)
+> * ![image](https://github.com/user-attachments/assets/8c662bf9-bda8-425d-96b6-f35b70b7f30a)
+> * ![image](https://github.com/user-attachments/assets/b3bb6d30-45bb-4a85-b51f-636d7db85031)
 
 
 - **Pikachu ex (A2b 022)**: A 4-Diamond Double Rare Basic Lightning-type card with 150 HP. Its attack, Thunderbolt, costs 3 Lightning Energy and deals 150 damage, but you must discard all Energy attached to Pikachu ex after attacking. Retreat cost is 1 Energy, with a weakness to Fighting (2x damage) and no resistance.
@@ -70,6 +70,10 @@
   - Poké Ball x2
 
 #### 4. Lucario ex Deck
+> ![image](https://github.com/user-attachments/assets/b8ae1a42-bd5d-43dd-8f3f-cf2124e44917)
+> ![image](https://github.com/user-attachments/assets/2db0cc1e-a584-4dbe-9896-ddcf5a90df72)
+> ![image](https://github.com/user-attachments/assets/7da73e7a-a461-44e4-a3be-f108c2d17327)
+
 - **Lucario ex (A2b 042)**: A 4-Diamond Double Rare Stage 1 Fighting-type card with 150 HP. Its attack, Aura Sphere, costs 3 Fighting Energy and deals 120 damage to the opponent’s Active Pokémon, plus 10 damage to one of their Benched Pokémon (your choice). Retreat cost is 1 Energy, with a weakness to Psychic (2x damage) and no resistance.
 - **Strategy**: Get Riolu to Lucario ex fast with Poké Ball, then use Aura Sphere to deal 120 damage while chipping away at the opponent’s Bench (10 damage) to set up future KOs. Early-game, Machop or Sandshrew can trade hits. Bench Machamp or Sandslash as secondary attackers. Red draws cards to maintain momentum, and Team Rocket Grunt disrupts Psychic-heavy opponents.
 - Pokémon (14):
@@ -171,6 +175,10 @@
   - Poké Ball x2
 
 #### 9. Bibarel ex Deck
+> ![image](https://github.com/user-attachments/assets/d310f87b-30dc-4ebf-9ca4-34d7fa2239ba)
+> ![image](https://github.com/user-attachments/assets/b1655ecb-9308-4cb3-ab19-e8e2086ec201)
+> ![image](https://github.com/user-attachments/assets/b77a8826-390e-460c-aa1f-6e3658806b51)
+
 - **Bibarel ex (A2b 064)**: A 4-Diamond Double Rare Stage 1 Colorless-type card with 150 HP. Its attack, Industrious Incisors, costs 3 Colorless Energy and deals 100 damage, then heals 30 damage from this Pokémon. Retreat cost is 2 Energy, with a weakness to Fighting (2x damage) and no resistance.
 - **Strategy**: Evolve Bidoof to Bibarel ex with Poké Ball, using Psyduck or Poliwag to stall early. Build 3 Energy for Industrious Incisors (100 damage, heal 30), sustaining Bibarel ex through trades. Bench Poliwrath or Dondozo for extra HP or damage. Pokémon Center Lady boosts longevity, and Iono digs for evolution pieces against Fighting decks.
 - Pokémon (14):
