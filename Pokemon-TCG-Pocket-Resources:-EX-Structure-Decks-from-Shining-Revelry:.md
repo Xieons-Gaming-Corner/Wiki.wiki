@@ -3,7 +3,6 @@
 > * The **Shining Revelry** expansion, released on March 27, 2025, in Pokémon TCG Pocket, introduces nine new EX Structure Decks as part of the EX Starter Deck missions (available until April 26, 2025). Below are the 20-card contents for each deck as provided in-game, centered around the nine new Pokémon ex cards from the set. Each deck has 20 cards, a maximum of 2 cards of the same name are allowed to be played in a deck. There is a minimum of 10 different cards in each deck, and a maximum of 20. You will receive all of the cards in the deck upon selecting one of the decks from the store with a Deck Exchange Ticket (Earned through missions during the event window). (Energy in TCGP is different than the TCG & is generated via the Energy Pile based on deck typing's, and as such there are no energy cards in any deck in the game). A description of each featured EX card and a hypothesized strategy for playing the deck are included below its title.
 
 #### 1. Charizard ex Deck
-> * ![](https://private-user-images.githubusercontent.com/109671906/428994501-25746a6c-3c7e-413e-86e3-bb5a6f7f1346.png)
 > * ![image](https://github.com/user-attachments/assets/4b0954ba-d7fe-436c-b892-c29447c017b7)
 > * ![image](https://github.com/user-attachments/assets/e40c8693-0370-4487-9979-ec3140d4f914)
 
