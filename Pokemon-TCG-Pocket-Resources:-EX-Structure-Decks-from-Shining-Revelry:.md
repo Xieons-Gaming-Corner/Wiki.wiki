@@ -1,6 +1,6 @@
 ### Shining Revelry EX Structure Decks - Pokémon TCG Pocket
-> * There may be some errors or inconsistancies between the in game structure EX decks provided to players - (Limit 1 per Player) - and the list below. If you notice any feel free to submit a PR for the fixes to the Wiki page - (Xieon) 
-
+> * WARNING: There may be some errors or inconsistancies between the in game structure EX decks provided to players - (Limit 1 per Player) - and the list below. If you notice any feel free to submit a ``pull request`` to the XGC wiki to correct any issues - 
+> * This resource should be taken as an initial starting point - please confirm the contents of the deck before locking in your 1 out of 9 limit 1 per player selection. 
 > * The **Shining Revelry** expansion, released on March 27, 2025, in Pokémon TCG Pocket, introduces nine new EX Structure Decks as part of the EX Starter Deck missions (available until April 26, 2025). Below are the exact 20-card contents for each deck as provided in-game, centered around the nine new Pokémon ex cards from the set. Each deck has 20 cards, a maximum of 2 cards of the same name, at least 10 different card names, and no Energy cards (Energy is generated via the Energy Pile based on deck typings). A description of each featured EX card and a hypothesized strategy for playing the deck are included below its title.
 
 #### 1. Charizard ex Deck
