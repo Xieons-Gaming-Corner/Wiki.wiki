@@ -1,7 +1,5 @@
 # Discord Colorized Code Blocks & Effects: 
 > * To do this wrap the text in `` ``` `` triple backticks, and on the first line next to the first three ticks, put the name of the language in all CAPITAL LETTERS example: `` ```MARKDOWN `` or `` ```PYTHON ``
-When rendered on your GitHub wiki, this will display as:
-
 
 ## LANGUAGE TABLE
 ```markdown
