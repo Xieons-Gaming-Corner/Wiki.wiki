@@ -1,3 +1,9 @@
+# The Shattered Veil Chalkboard Passwords:
+![image](https://github.com/user-attachments/assets/6433ebe7-e804-428e-808a-2aaaf7a4e880)
+# Citadelle Des Morts Raven Sword:
+![image](https://github.com/user-attachments/assets/ed75bbb2-507d-421d-8c96-5c91fc7e550a)
+
+
 # Zombie Weapon Camo Challenge Checklist 
 If you want to use this, you can [download](https://github.com/Xieons-Gaming-Corner/Wiki/blob/main/bo6_weaponchart.txt) a ``.txt`` file - copy/paste the contents into a markdown editor - tables are not supported in Discord, and will break the formatting.
 
