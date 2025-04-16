@@ -1,0 +1,12 @@
+# Yoruichi Kisaragi
+> * Character Name: Yoruichi Kisaragi
+> * Zanpakutō Name: Hoshizume (Star Talon)
+> * Shikai Release: "Eclipse: Luna"
+
+![image](https://github.com/user-attachments/assets/f7b3a121-df7e-42da-b041-9aa3532208d1)
+
+> When Yoruichi utters the command "Eclipse: Luna," a blinding light flashes behind her, mimicking a solar eclipse with her silhouette standing as the moon against the radiant "sun." The brilliance momentarily blinds her foes, casting long, dramatic shadows across the battlefield. As the light dims, Hoshizume’s blade dissolves into a cascade of starlight, swirling around her body. This starlight transforms into an ethereal, barely-there outfit that looks as though the night sky itself has draped over her skin. The "fabric" is a deep, shimmering indigo, speckled with countless twinkling stars that shift and sparkle with her every movement, giving the illusion that she’s wearing the cosmos. It’s semi-translucent, clinging to her curves in a way that reveals almost everything while maintaining a celestial mystique—small constellations trace along her form, accentuating her figure with glowing trails of stardust. From her back, her wings emerge, their razor-sharp edges glinting like crescent moons, each feather-like blade reflecting the starry patterns of her attire. These wings allow her to glide with unmatched grace, slicing through enemies with deadly precision as she moves, a living embodiment of the night sky.
+
+## Bankai: "Butterfly Effect: Hoshizume no Kaosō" (Star Talon's Chaos Chain)
+In her Bankai, the celestial theme deepens. The eclipsed light intensifies, bathing the battlefield in a twilight glow where her starry attire glows even brighter, the constellations on her body now pulsing with cosmic energy. The night sky that clothes her becomes more dynamic—nebulae swirl across her skin in hues of purple and blue, and shooting stars streak across her form, leaving trails of light that dazzle and disorient. Her wings expand, their razor edges now shimmering with the full spectrum of a galaxy, capable of cutting through anything in her path. The "Butterfly Effect" remains her Bankai’s core ability: as long as she can imagine a chain of events leading to an outcome, it will happen. For instance, she might envision a falling petal distracting an enemy, leading to a fatal misstep, and reality bends to her will, making her a goddess of fate on the battlefield, all while wrapped in the breathtaking expanse of the night sky.
+
