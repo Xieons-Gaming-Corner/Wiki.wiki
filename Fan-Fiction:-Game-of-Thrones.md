@@ -1,0 +1,68 @@
+# Game of Consoles: The War of the Five Scalpers
+
+A reimagining of *Game of Thrones* where the War of the Five Kings is fought over the Nintendo Switch 2, its exorbitant 500-gold-dragon price, and rampant scalpers hoarding stock for profit. The Iron Throne symbolizes control over the console supply chain, driving a satirical conflict of greed, consumerism, and gamer rage in Westeros.
+
+## The Five Kings
+
+1. **Joffrey Baratheon, Scalper King** (Lannister-Baratheon)  
+   - **Motive**: Monopolizes Switch 2s using Cersei’s gold, reselling at 300% markup on “King’s Landing eBay.” Mocks peasants on *Westerosi Twitch*.  
+   - **Tactics**: Deploys bots to crash retailer sites; Kingsguard intimidates rivals.  
+   - **Quote**: “I’ll have every Switch 2, and you’ll beg for my scraps!”
+
+2. **Robb Stark, Just Gamer** (Stark)  
+   - **Motive**: Fights for fair access, demanding Nintendo lower prices to 300 dragons.  
+   - **Tactics**: Raids scalper warehouses with direwolf Grey Wind; redistributes consoles to smallfolk.  
+   - **Quote**: “Winter is coming… for those who scalp the North’s joy!”
+
+3. **Stannis Baratheon, Righteous Reseller** (Baratheon of Dragonstone)  
+   - **Motive**: Claims divine right to regulate Switch 2 sales, despising scalpers and Robb’s chaos.  
+   - **Tactics**: Melisandre sabotages rival accounts; Davos smuggles consoles from Essos.  
+   - **Quote**: “The console is mine by right. All who deny it are my foe.”
+
+4. **Renly Baratheon, Charismatic Influencer** (Baratheon of Storm’s End)  
+   - **Motive**: Seeks clout by promising free Switch 2s, caring little for gaming.  
+   - **Tactics**: Margaery’s #Switch2ForAll campaign hypes rigged giveaways; Loras charms retailers.  
+   - **Quote**: “Why fight over consoles when you can just love me?”
+
+5. **Balon Greyjoy, Pirate Profiteer** (Greyjoy)  
+   - **Motive**: Rejects retail, pirating Switch 2 firmware for hacked consoles.  
+   - **Tactics**: Reavers raid shipments; Asha hacks Nintendo servers for game codes.  
+   - **Quote**: “We do not queue. We take what is ours.”
+
+## Key Players
+
+- **Smallfolk**: Gamers caught in the crossfire, some joining Robb, others scammed by Renly or Joffrey.  
+- **Daenerys Targaryen**: In Essos, wields three modded Switch 2s, vowing to end scalping but hindered by region-locks.  
+- **Night’s Watch**: Jon Snow distributes old Switch 1s at the Wall, facing wildling riots for Switch 2s.  
+- **Varys & Littlefinger**: Varys sows chaos to weaken kings; Littlefinger runs a secret scalping ring.  
+- **Nintendo of Yi Ti**: Indifferent corporation limits production, fueling the war.
+
+## Major Events
+
+1. **Red Pre-Order**: Joffrey’s bots secure 90% of pre-orders, sparking a riot.  
+2. **Battle of Black Friday**: Robb ambushes a Lannister caravan, but Stannis burns the stockpile.  
+3. **Renly’s Hype Tourney**: A publicity stunt ends with Renly’s death by Melisandre’s shadow.  
+4. **Iron Hack**: Balon leaks *Super Mario Odyssey 2*, but Joffrey region-locks consoles.  
+5. **Console Council**: Robb’s parley fails; Joffrey poisons lords, escalating the war.
+
+## Themes
+
+- **Greed vs. Community**: Switch 2 symbolizes consumerism’s divisive power.  
+- **Artificial Scarcity**: Nintendo’s tactics mirror the Iron Throne’s control.  
+- **Scalping as Betrayal**: Scalpers exploit gamer passion for profit.  
+- **Smallfolk’s Plight**: Gamers suffer as lords manipulate access.
+
+## Ending
+
+As Westeros burns, Daenerys storms King’s Landing with her dragon-skinned Switch 2s, toppling Joffrey’s scalping empire in a blaze of righteous fury. Robb falls to Bolton treachery, his dream of fair gaming betrayed by a new scalping dynasty. Stannis, broken by his sacrifices, retreats to Dragonstone, his vision of order in ashes. Balon’s pirated consoles falter under Nintendo’s patches, leaving the Iron Islands in chaos. Yet hope emerges from the smallfolk: led by a coalition of gamers, modders, and Jon Snow’s Night’s Watch, they forge an underground network, sharing open-source Switch 2 emulators and free games. Littlefinger, poised to monopolize the market, finds his throne hollow as the smallfolk reject his prices, chanting, “The game belongs to us!” In the final scene, a young gamer in Flea Bottom boots up a hacked Switch 2, smiling as *Zelda*’s music plays, while Bran, the tech oracle, whispers, “The true power was never in the console, but in those who play together.”
+
+## Post-Credits Scene
+
+At the Wall, a young Night’s Watch recruit, eerily resembling Jon Snow—like a mirror of his younger self—stares at the Stark bastard. The boy, clutching a battered Switch 1, speaks sharply: “Hold up—wait a minute—who are you?” Jon, weathered by duty, replies, “For I am Jon Snow, bound to the Night’s Watch forever. King? I never wanted it anyway.” The boy’s eyes narrow, his voice like the chill of a White Walker: “Never wanted to be king, not even a little bit, Xieon?” Jon freezes, turning as he walks away. “Listen, kid,” he says, “I haven’t gone by that name in years. I’ve grown up.” He pauses, softening. “Be careful you don’t grow up too fast like me.” But when he turns back, the boy is gone—vanished into the snow. Was he ever there? Or was he a ghost of Jon’s past, a flicker of the gamer he once was?
+
+## Fair Use and Legality
+
+This work is a transformative, non-commercial parody and satire created under fair use principles. It reimagines characters, settings, and themes from *Game of Thrones* (owned by George R.R. Martin, HBO, and related entities) and references Nintendo’s intellectual property (e.g., Nintendo Switch, *The Legend of Zelda*, *Super Mario Odyssey*) for comedic and critical purposes, specifically to comment on gaming culture, consumerism, and scalping. No copyrighted material is reproduced, and all original narrative elements, including the concept, plot, and dialogue, are the intellectual property of Dave/Xieon. This work is not affiliated with or endorsed by HBO, George R.R. Martin, Nintendo, or any related parties. For inquiries, contact Xieon’s Gaming Corner.
+
+---
+*Inspired by Game of Thrones, reimagined as a satire of tech culture and scalping - a blend of pop-culture, nerd-culture (gaming culture, tech culture), parody, and satire. Written by Dave/Xieon - Owner of Xieon’s Gaming Corner.*
