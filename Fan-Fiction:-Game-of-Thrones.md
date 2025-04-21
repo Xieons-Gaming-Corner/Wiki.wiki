@@ -1,8 +1,10 @@
 # Game of Consoles: The War of the Five Scalpers
+![image](https://github.com/user-attachments/assets/281a810b-7da1-4385-97b4-bfc4b37324cd)
 
 A reimagining of *Game of Thrones* where the War of the Five Kings is fought over the Nintendo Switch 2, its exorbitant 500-gold-dragon price, and rampant scalpers hoarding stock for profit. The Iron Throne symbolizes control over the console supply chain, driving a satirical conflict of greed, consumerism, and gamer rage in Westeros.
 
 ## The Five Kings
+![image](https://github.com/user-attachments/assets/f39b36d7-852a-42e5-bbd5-5995b59e2105)
 
 1. **Joffrey Baratheon, Scalper King** (Lannister-Baratheon)  
    - **Motive**: Monopolizes Switch 2s using Cersei’s gold, reselling at 300% markup on “King’s Landing eBay.” Mocks peasants on *Westerosi Twitch*.  
