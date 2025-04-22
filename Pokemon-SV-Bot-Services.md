@@ -1,6 +1,6 @@
 # Available Raids for Request:
 The following are the raids available for Paldea, on the ``Violet`` Version of the Game - from Xieon's Gaming Corner that have the Jumbo/Mini Marks. 
-![image](https://github.com/user-attachments/assets/f7da468a-2f40-46d5-a773-59ac14b6e178)
+## Map ``Paldea`` Version:``Violet`` Marks:``Jumbo or Mini`` Shiny: ``Yes``![image](https://github.com/user-attachments/assets/f7da468a-2f40-46d5-a773-59ac14b6e178)
 
 
 # Discord Users ``/RAID_CODE_REQUEST``
