@@ -1,3 +1,8 @@
+# Available Raids for Request:
+The following are the raids available for Paldea, on the ``Violet`` Version of the Game - from Xieon's Gaming Corner that have the Jumbo/Mini Marks. 
+![image](https://github.com/user-attachments/assets/f7da468a-2f40-46d5-a773-59ac14b6e178)
+
+
 # Discord Users ``/RAID_CODE_REQUEST``
 > * This command is specifically enabled for all users of the Discord to use as a slash command in [this channel](https://discord.com/channels/829181609156411463/1284690885224955904)
 > * A command that when used in the specified channel(s) in the Xieon's Gaming Corner server that provides the user with a drop down list of Pokemon to select, and will return a raid seed to use for ["Self Service Raid Requests"](https://discord.com/channels/829181609156411463/1284690885224955904) such that you can run the command for a raid whenever you're available since we try to maintain as close to a 24/7 bot uptime as we can. 
