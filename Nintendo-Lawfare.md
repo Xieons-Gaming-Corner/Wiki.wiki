@@ -17,5 +17,5 @@ Nintendo has filed documents in California seeking for the identify of the indiv
 
 ## DISCORD SPECIFICS: 
 > * USER: ``"GAMEFREAKOUT"``
-> * ![Uploading image.png…]()
+> * ![image](https://github.com/user-attachments/assets/47e481fd-3db6-40b5-90bb-10f3d27da08b)
 > * ![image](https://github.com/user-attachments/assets/e4dbd9a0-68b5-4cf4-8bab-978171e9f02d)
