@@ -3,7 +3,7 @@ In Pokémon games, while many wild Pokémon have an equal 50% chance of being ma
 
 **Common Gender Ratios in Pokémon**  
 - **50% Male / 50% Female**: The default for most species (e.g., *Pidgey*, *Rattata*).  
-- **87.5% Male / 12.5% Female**: Often used for rare or powerful Pokémon (e.g., *Tauros*, starters like *Bulbasaur*).  
+- **87.5% Male / 12.5% Female**: Often used for rare or powerful Pokémon (e.g., *Tauros*, starters like *Bulbasaur*, **Litleo** is included here  
 - **12.5% Male / 87.5% Female**: Used for some female-heavy species (e.g., *Vulpix*, *Clefairy*).  
 - **75% Male / 25% Female**: Common for certain species (e.g., *Machop*, *Abra*).  
 - **25% Male / 75% Female**: Seen in others (e.g., *Jigglypuff*, *Meowth*).  
