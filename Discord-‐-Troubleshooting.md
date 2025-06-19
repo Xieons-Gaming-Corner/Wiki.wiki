@@ -1,7 +1,5 @@
-Without the code block:
-
-
-Missing blue arrow issue (send button) in Discord’s text input field on your mobile device, despite the keyboard appearing, is a known bug reported by some users. This problem can stem from UI glitches or app-specific issues on mobile, particularly Android or iOS. Since you mentioned not updating the app, it’s possible the current version has a persistent bug or compatibility issue. Here are potential causes and solutions:
+# Missing blue arrow issue (send button) on Discord Mobile
+Discord’s text input field on your mobile device, despite the keyboard appearing, is a known bug reported by some users. This problem can stem from UI glitches or app-specific issues on mobile, particularly Android or iOS. Since you mentioned not updating the app, it’s possible the current version has a persistent bug or compatibility issue. Here are potential causes and solutions:
 
 **Possible Causes**
 - **UI Bug in Discord App**: The send button can disappear due to a glitch, especially in specific text channels or when switching between chats. This has been reported in landscape mode or with certain UI interactions.
