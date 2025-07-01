@@ -1,3 +1,39 @@
+# Discord Troubleshooting Tutorials - 
+
+# Clearing the cache from Discord as a troubleshooting method to resolve improperly displaying embeds, or other features. 
+> * Clearing the cache from Discord as a troubleshooting method to resolve improperly displaying embeds, or other features. 
+
+## How to clear the Cache from Discord on Windows
+1. Close Discord completely (ensure it's not running in the background).
+2. Press `Win + R` to open the Run dialog.
+3. Type `%appdata%\discord` and press Enter.
+4. Locate the following folders:
+   - `Cache`
+   - `Code Cache`
+   - `GPUCache`
+5. Delete these folders.
+6. Restart Discord.
+## How to clear the Cache from Discord on MAC OS
+1. Quit Discord entirely.
+2. Open Finder and press `Cmd + Shift + G` to open the "Go to Folder" dialog.
+3. Type `~/Library/Application Support/discord` and press Enter.
+4. Locate the following folders:
+   - `Cache`
+   - `Code Cache`
+   - `GPUCache`
+5. Delete these folders.
+6. Restart Discord.
+## For Future Reference - How to clear the Cache from Discord on Linux OS
+1. Close Discord completely.
+2. Open your file manager or terminal.
+3. Navigate to `~/.config/discord`.
+4. Locate the following folders:
+   - `Cache`
+   - `Code Cache`
+   - `GPUCache`
+5. Delete these folders.
+6. Restart Discord.
+
 # Missing blue arrow issue (send button) on Discord Mobile
 Discord’s text input field on your mobile device, despite the keyboard appearing, is a known bug reported by some users. This problem can stem from UI glitches or app-specific issues on mobile, particularly Android or iOS. Since you mentioned not updating the app, it’s possible the current version has a persistent bug or compatibility issue. Here are potential causes and solutions:
 
