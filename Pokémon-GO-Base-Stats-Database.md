@@ -81,4 +81,4 @@ This database is provided for free use under the condition that proper credit is
 - **Usage**: Copy the entire code block and paste it into your wiki (e.g., GitHub wiki, MediaWiki, or project documentation). If your wiki doesn’t support code blocks, remove the outer ``` delimiters after pasting.
 - **Verification**: The entry matches your requirements and includes all provided text, with the CP formula properly formatted in a code block. It avoids any unrelated content (e.g., stock predictions).
 
-If you need further tweaks or additional sections, please let me know exactly what to adjust, and I’ll get it right!
+If you need further tweaks or additional sections, please let us knnow in the [XGC Support Server](https://discord.gg/Xieon)
