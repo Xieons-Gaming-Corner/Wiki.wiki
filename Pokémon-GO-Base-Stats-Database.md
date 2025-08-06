@@ -1,8 +1,13 @@
 # Pokémon GO Base Stats Database
 After we, XGC, created this database for our own internal purposes we decided to make it a publicly available asset for the broader Pokemon Community - 
+## DATABASE DOWNLOAD
+> * The Database can be downloaded from XGC's Github at [pokemon_base_stats.json](https://github.com/Xieons-Gaming-Corner/Wiki/blob/main/tutorials/assets/pokemon_base_stats.json)
 ## Overview
 This is a database for all of the Pokémon's Base Stat Values - These are used to plug into the CP Calculation to find a CP for a Pokémon in Pokémon GO using the formula:
 
+
+
+POKEMON GO's CP CALCULATION FORMULA
 ```text
 CP = (Attack * sqrt(Defense) * sqrt(Stamina) * Level_Scalar^2) / 10
 ```
