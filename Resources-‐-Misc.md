@@ -6,11 +6,6 @@ Various resources that are not maintained, nor, distributed by XGC. For example 
 ## Instagram
 > * [Best Practices](https://github.com/Xieons-Gaming-Corner/public_records/blob/main/documentation/instagram/best_practices.md)
 
-## Partners
-Xieon's Gaming Corner owns the domains ``https://xieon.xyz`` and ``https://xieon.one``, these are TLD (Top Level Domains), and we issue subdomains to those members/communities/organizations of which we feel we wouldn't be here without - and as a token of gratitude we offer them that as a thank you. For example ``http://blaines.xieon.xyz`` will take you to Blaines Discord - 
-> * [Blaines](http://blaines.xieon.xyz)
-> * [Star Lordz/Darth Vader](http://starlordz.xieon.xyz)
-
 
 ## Thank you's, Credits, Works, ETC
 XGC's Founder/Co-Owners/Staff personally, ethically, and morally, deserve recognition for the various aspects of assistance from big to small that has allowed XGC to grow, prosper, and thankfully still exist to this day. 
