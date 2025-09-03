@@ -1,3 +1,8 @@
+# Resources: 
+> * Pokemon Showdown - "Showdown Set" - [Official Generator Tool](https://play.pokemonshowdown.com/teambuilder)
+This is a great resource. PkHex is a deep dependency , and it uses Pokemon Showdown Style Sets - as such do most bots. You can use this tool to create correctly formatted Showdown Set Syntax to use with XGC's Raid & Trade Bots to requests Pokemon, or set the partner Pokemon for a raid. This is not how you request a raid, but is used for requesting trades, or setting the raid bots partner for the raid you have already requested. 
+
+
 # Available Raids for Request:
 The following are the raids available for Paldea, on the ``Violet`` Version of the Game - from Xieon's Gaming Corner that have the Jumbo/Mini Marks. 
 ## Map ``Paldea`` Version:``Violet`` Marks:``Jumbo or Mini`` Shiny: ``Yes``![image](https://github.com/user-attachments/assets/f7da468a-2f40-46d5-a773-59ac14b6e178)
