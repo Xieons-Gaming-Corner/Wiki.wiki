@@ -7,6 +7,11 @@ This is a great resource. PkHex is a deep dependency , and it uses Pokemon Showd
 The following are the raids available for Paldea, on the ``Violet`` Version of the Game - from Xieon's Gaming Corner that have the Jumbo/Mini Marks. 
 ## Map ``Paldea`` Version:``Violet`` Marks:``Jumbo or Mini`` Shiny: ``Yes``![image](https://github.com/user-attachments/assets/f7da468a-2f40-46d5-a773-59ac14b6e178)
 
+# Image opf all raid posses for the ``Paldea`` Map on Pokemone Scarlet/Violet - 
+> * <img width="497" height="681" alt="image" src="https://github.com/user-attachments/assets/5935b9ca-40bc-4b44-a07e-e9aca60ac5c9" />
+> * <img width="790" height="484" alt="image" src="https://github.com/user-attachments/assets/d76360be-4056-4e2d-8796-814aebc95435" />
+
+
 
 # Discord Users ``/RAID_CODE_REQUEST``
 > * This command is specifically enabled for all users of the Discord to use as a slash command in [this channel](https://discord.com/channels/829181609156411463/1284690885224955904)
