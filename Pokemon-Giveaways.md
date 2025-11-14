@@ -1,4 +1,5 @@
 # Pokemon Giveaways VIA Code/Mystery Gift: 
+> * ``Last Edited November 12th, 2025`` 
 
 Here are the current Pokemon Givewaways across various different games using the Mystery Gift, and the Code Methods: 
 ```markdown
