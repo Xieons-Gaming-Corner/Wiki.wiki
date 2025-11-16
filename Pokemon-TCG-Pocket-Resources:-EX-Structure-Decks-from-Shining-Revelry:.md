@@ -1,3 +1,49 @@
+# Share Feature in Pokémon Trading Card Game Pocket
+
+## Overview
+
+Released on October 30, 2025, the new **Share Feature** in Pokémon TCG Pocket allows players to give high-rarity cards to their friends with greater ease and flexibility. This feature enhances the social and collection aspects of the game by enabling gifting of valuable cards without the traditional constraints of trading approvals.
+
+## Key Details
+
+- Players can share **one card per friend per day**.
+- Eligible cards for sharing include rarity levels from **Diamond (♢) to Four Diamonds (♢♢♢♢♢)**, including cards from the latest expansions.
+- Receiving players can accept **one shared card per day** from their friends.
+- Sharing is convenient and instantaneous — like giving a gift directly without the need for multi-step trade confirmations.
+
+## Additional Updates in the Same Release
+
+- **Expanded Range of Tradable Cards:**  
+  Trading now supports more card rarities, including Two-Star (★★) and Shiny 1–Shiny 2 rarity cards alongside the previously tradable rarities.
+  
+- **Improved Wonder Pick Feature:**  
+  Unobtained cards from the latest expansion will appear more frequently in Wonder Pick, and the card count you currently own will be displayed on each card for easier tracking.
+
+## Benefits
+
+- Encourages increased interaction and generosity within the community.
+- Makes obtaining rare and valuable cards easier and more fun.
+- Complements expanded trading options to help players complete their collections.
+- Supports new card expansions by allowing easy sharing of hot, newly released cards.
+
+## How to Access
+
+- The Share Feature is accessible through the **Social Hub** tab in the Pokémon TCG Pocket app.
+- Simply select a friend and a card to share within the eligible rarity range.
+- Cards will appear in the receiving player's Gifts section for acceptance.
+
+## References
+
+- Official Pokémon Producer Letter, October 2025  
+- Pokémon TCG Pocket Social Hub Updates  
+- Pokémon TCG Pocket First Anniversary Feature Rollout
+
+---
+
+*This feature marks a major step forward in social gameplay and collection management within Pokémon TCG Pocket, enriching the player experience and fostering stronger community connections.*
+
+
+
 ### **Shining Revelry** EX Structure Decks - Pokémon TCG Pocket
 ***WARNING: There may be some errors or inconsistencies between the in-game Structure EX decks provided to players - (Limit 1 per Player) - and the list below. If you notice any, feel free to submit a ``pull request`` to the XGC wiki to correct any issues - Please confirm the deck list before using your ticket to claim. This resource should be taken as an initial starting point for TCGP play with the 9 Shining Revelry Structure EX Decks. - Double confirm , again, the contents of the deck before locking in your 1 out of 9 limit 1 per player selection.***
 > * The **Shining Revelry** expansion, released on March 27, 2025, in Pokémon TCG Pocket, introduces nine new EX Structure Decks as part of the EX Starter Deck missions (available until April 26, 2025). Below are the 20-card contents for each deck as provided in-game, centered around the nine new Pokémon ex cards from the set. Each deck has 20 cards, a maximum of 2 cards of the same name are allowed to be played in a deck. There is a minimum of 10 different cards in each deck, and a maximum of 20. You will receive all of the cards in the deck upon selecting one of the decks from the store with a Deck Exchange Ticket (Earned through missions during the event window). (Energy in TCGP is different than the TCG & is generated via the Energy Pile based on deck typing's, and as such there are no energy cards in any deck in the game). A description of each featured EX card and a hypothesized strategy for playing the deck are included below its title.
