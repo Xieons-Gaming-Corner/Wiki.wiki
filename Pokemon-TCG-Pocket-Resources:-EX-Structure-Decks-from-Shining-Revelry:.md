@@ -44,7 +44,7 @@ Released on October 30, 2025, the new **Share Feature** in Pokémon TCG Pocket a
 
 
 
-### **Shining Revelry** EX Structure Decks - Pokémon TCG Pocket
+# **Shining Revelry** EX Structure Decks - Pokémon TCG Pocket
 ***WARNING: There may be some errors or inconsistencies between the in-game Structure EX decks provided to players - (Limit 1 per Player) - and the list below. If you notice any, feel free to submit a ``pull request`` to the XGC wiki to correct any issues - Please confirm the deck list before using your ticket to claim. This resource should be taken as an initial starting point for TCGP play with the 9 Shining Revelry Structure EX Decks. - Double confirm , again, the contents of the deck before locking in your 1 out of 9 limit 1 per player selection.***
 > * The **Shining Revelry** expansion, released on March 27, 2025, in Pokémon TCG Pocket, introduces nine new EX Structure Decks as part of the EX Starter Deck missions (available until April 26, 2025). Below are the 20-card contents for each deck as provided in-game, centered around the nine new Pokémon ex cards from the set. Each deck has 20 cards, a maximum of 2 cards of the same name are allowed to be played in a deck. There is a minimum of 10 different cards in each deck, and a maximum of 20. You will receive all of the cards in the deck upon selecting one of the decks from the store with a Deck Exchange Ticket (Earned through missions during the event window). (Energy in TCGP is different than the TCG & is generated via the Energy Pile based on deck typing's, and as such there are no energy cards in any deck in the game). A description of each featured EX card and a hypothesized strategy for playing the deck are included below its title.
 
