@@ -62,4 +62,4 @@ No risk of bricking, instability, or detection from this boot method alone. The 
 
 ---
 
-*For detailed visuals and setup guides, see the [NH Switch Guide](https://switch.hacks.guide).*
+*For more details, and assistance, troubleshooting, or to join a community of like minded gamers check out the [XGC Support Server](https://discord.gg/Xieon)
