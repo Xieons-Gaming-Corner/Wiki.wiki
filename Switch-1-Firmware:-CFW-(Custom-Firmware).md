@@ -1,3 +1,8 @@
+# Official Nintendo Switch Firmware: 
+The latest firmware version officially pushed by Nintendo to the Switch 1 and 2 can be found [here](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22525/~/nintendo-switch-system-update-information#current). 
+
+It is **HIGHLY** advised that you never update the Switch firmware unless you have to, and if operating on CFW make sure compatiability with the new firmware version has been achieved before updating or you're likely to get stuck waiting for the CFW to catch up to the changes, and in the meantime be without use of your CFW system. 
+
 # Booting Atmosphere CFW via `fusee.bin` – Is It Safe?
 
 **Last Updated:** November 15, 2025 09:35 PM EST  
