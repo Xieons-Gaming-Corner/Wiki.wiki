@@ -575,6 +575,26 @@ XGC has tracked Legends Z-A since pre-launch 2025, compiling this resource as me
     "stats": "HP: 65, Atk: 154, Def: 60, SpA: 75, SpD: 60, Spe: 151",
     "description": "Mega Dimension Z-Mega Absol with Dark/Ghost typing and extreme Speed.",
     "image": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/359_f2.png"
+  },
+  "Primal Kyogre": {
+    "type": "Water",
+    "ability": "Primordial Sea",
+    "stats": "HP: 100, Atk: 150, Def: 90, SpA: 180, SpD: 160, Spe: 90",
+    "description": "Primal Kyogre commands the seas with cataclysmic might, drowning the world in torrential storms.",
+    "evolutionStone": "Blue Orb",
+    "image": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/382_f2.png"
+  },
+  "Primal Groudon": {
+    "type": "Ground/Fire",
+    "ability": "Desolate Land",
+    "stats": "HP: 100, Atk: 180, Def: 160, SpA: 150, SpD: 90, Spe: 90",
+    "description": "Primal Groudon reshapes the earth with molten fury, scorching the land under an unrelenting sun.",
+    "evolutionStone": "Red Orb",
+    "image": "https://assets.pokemon.com/assets/cms2/img/pokedex/full/383_f2.png"
   }
 }
+
+
+
 ```
+<img width="733" height="360" alt="image" src="https://github.com/user-attachments/assets/0ddad4f6-3c50-4515-99c0-dbe160d71473" />
