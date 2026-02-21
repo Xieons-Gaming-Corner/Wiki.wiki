@@ -1,4 +1,13 @@
 # Pokemon Related Commands for XGC Discord Bot
+## ``/pokedex`` command:
+> * Pokedex Version: All Pokemon from `Bulbasaur` Number:`0001` through `Pecharunt` Number:`1025`
+> * Permission Level: All Users - 
+> * Working Channels: Pokemon Channels
+> * Command Syntax: Slash Command - ``/pokedex {number}`` - where {number} is a 4-digit representation of a Pokemon's National Dex Entry - for example, the Pokemon `MEW` would have a `{number}` equal to `0151`; therefore full command syntax would be: `/pokedex 0151`
+> * Returns: 
+<img width="592" height="378" alt="image" src="https://github.com/user-attachments/assets/bf50927f-3fa7-49e7-ba07-a0e55b101cc4" />
+
+> * Note: The current embed is subject to change. This is the current view for the current build of XGC's Server Bot
 ## ``/tera_weakness`` command: 
 > * Permission Level: All Users - 
 > * Working Channels: Pokemon Channnels 
