@@ -1,6 +1,6 @@
 # Discord Troubleshooting Tutorials - 
 
-## How to spot a Discord Scam: 
+# How to spot a Discord Scam: 
 ```⚠️ Security Alert — Suspicious Friend Requests ⚠️
 
 Three accounts attempted to add me as a friend. In case you don't know, adding friends on Discord is a security risk — you should not add random people from random servers.
