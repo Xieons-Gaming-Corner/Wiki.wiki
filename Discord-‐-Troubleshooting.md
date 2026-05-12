@@ -1,5 +1,3 @@
-# Discord Troubleshooting Tutorials - 
-
 # How to spot a Discord Scam: 
 ```⚠️ Security Alert — Suspicious Friend Requests ⚠️
 
@@ -57,6 +55,8 @@ All users should have 2FA (Two-Factor Authentication) enabled on their accounts.
 
 — Xieon | Xieon's Gaming Corner
 🔗 discord.gg/Xieon```
+
+# Discord Troubleshooting Tutorials - 
 
 # Clearing the cache from Discord as a troubleshooting method to resolve improperly displaying embeds, or other features. 
 > * Clearing the cache from Discord as a troubleshooting method to resolve improperly displaying embeds, or other features. 
