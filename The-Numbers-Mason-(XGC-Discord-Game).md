@@ -2,7 +2,7 @@
 **Release date:** July 20, 2026
 
 ## Overview
-The Numbers Mason is a counting game played in `#🔟➖the-numbers-mason`.
+The Numbers Mason is a counting game played in `#🔟➖the-numbers-mason`. This is a variation of the popular Discord "Counting" Server game programmed by Xieon - 
 
 Players work together to count upward one number at a time. If someone posts the wrong next number, the count resets back to `1`.
 
