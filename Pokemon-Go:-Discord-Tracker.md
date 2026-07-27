@@ -1,8 +1,89 @@
-# Anniversary Background Commands Guide
+# Pokemon Go Discord Commands - 
+
+## Top Pokemon Go Raid Attackers + Budget Attackers: 
+
+## `/top_dps_by_type`
+
+Displays the top raid attackers for a selected Pokémon type in Pokémon GO.
+
+### Syntax
+`/top_dps_by_type [pokemon_type]`
+
+### Description
+Use this command to view the strongest raid attackers for one of the 18 Pokémon types.  
+The bot returns:
+- Top 5 overall raid attackers
+- Top 3 budget-friendly counters
+- A type dropdown to switch results without rerunning the command
+
+### Parameter
+- `pokemon_type` — Optional. The type you want to view.
+
+### Supported Types
+- Normal
+- Fire
+- Water
+- Electric
+- Grass
+- Ice
+- Fighting
+- Poison
+- Ground
+- Flying
+- Psychic
+- Bug
+- Rock
+- Ghost
+- Dragon
+- Dark
+- Steel
+- Fairy
+
+### Default Behavior
+If no type is selected, the command uses the configured default raid type.
+
+Example:
+`/top_dps_by_type`
+
+### Example With Type
+`/top_dps_by_type pokemon_type: Bug`
+
+### What the Bot Shows
+The embed includes:
+- Type name and emoji
+- Top 5 attackers for that type
+- Top 3 budget counters
+- Pokémon GO branding thumbnail
+- Auto-delete footer notice
+
+### Dropdown Behavior
+After the command runs, a dropdown appears below the embed.
+- Select any of the 18 types
+- The same message updates instantly
+- No new message spam is created
+
+### Access Behavior
+Only the user who opened the dropdown can interact with it.  
+Other users can still view the message, but they cannot change the selected type.
+
+### Timeout Behavior
+After a short period:
+- The dropdown is disabled
+- The message is deleted automatically
+
+### Missing Data Behavior
+If a type has no configured raid data, the bot sends a fallback embed explaining that the data for that type is missing instead of crashing.
+
+### Best Use Cases
+- Planning raid teams
+- Checking top counters by type
+- Comparing high-end vs budget raid attackers
+- Helping newer players decide what to power up
+## Anniversary Background Commands Guide
 
 This guide explains how to use the anniversary background commands in the Discord bot.
 
-## Available commands
+### Available commands
 
 The system includes four user-facing slash commands:
 
@@ -11,7 +92,7 @@ The system includes four user-facing slash commands:
 - `/anniversary_bg_upload` — uploads an image for one registered catch.
 - `/anniversary_bg_showoff` — opens a gallery-style showoff view for saved catch images.
 
-## What the checklist tracks
+### What the checklist tracks
 
 The checklist is designed to track 10th anniversary background catches across these groups:
 
@@ -39,7 +120,7 @@ In that format:
 - A plain number means the Pokémon is owned with the anniversary background.
 - A number followed by `*` means the Pokémon is owned as shiny with the anniversary background.
 
-## `/anniversary_bg`
+### `/anniversary_bg`
 
 This is the main command for viewing and editing the checklist. It opens as an ephemeral response, which means only the person who ran the command can see it in Discord.
 
