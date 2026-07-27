@@ -22,5 +22,5 @@
 > * Permission Level: All Users
 > * Works in all Pokemon Channels - 
 > * Command Syntax: Slash Command : ``/typematchup``
-Will return a table of single type matchups that will self delete in 60seconds - This is the full table for all 18 types - Visible to everyone for the 60s duration
-> * ![image](https://github.com/user-attachments/assets/b710fa20-76fb-4b39-886f-db5cc110bd8b)
+Will return a table of single or double type matchups that will self delete in 60seconds - This is the full table for all 18 types - Visible to everyone for the 60s duration
+> * ![image](https://github.com/user-attachments/assets/3b43db27-d731-462a-918c-f278fc6c84bc)
