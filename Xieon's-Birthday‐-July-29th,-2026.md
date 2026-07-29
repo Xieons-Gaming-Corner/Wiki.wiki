@@ -18,6 +18,9 @@ Since we aren’t monetized on YouTube yet, support through Twitch subs or direc
 
 If you’re able to contribute at all, it genuinely helps keep XGC going—and can also be seen as a way to support everything I’ve put into building and running this community over the past 3+ years. It’s been a lot to manage, and every bit of support makes a difference.(Please contact Xieon before making a specific donation since sometimes platforms like cashapp will eat the whole thing) 
 
+## USERS WHOS SUPPORT XGC/XIEON ON TODAY (HIS BIRTHDAY)
+> * Will bare minimum get  a customer serverdex role and added to serverdex salon, I'm not sure the higher boundoff top of my head right now. 
+
 ## Stream Notes
 
 This won’t be a perfectly continuous 24-hour stream. I’ll still need short breaks throughout the day for things like:
