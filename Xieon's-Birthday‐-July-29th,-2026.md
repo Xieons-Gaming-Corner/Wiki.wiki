@@ -1,4 +1,5 @@
 # Xieon’s Birthday Stream – July 29, 2026
+> * Its no secret that myself (Dave/Xieon) has a lot, mostly only staff knows about that he's been dealing with - His birthday, since his daughter was born has been consistantely alone, with no plans, or anything - So maybe doing a stream like this I can encourage some interraction
 
 I don’t usually like asking for money or putting that kind of pressure on the community—but since it’s my birthday, I figured this might be one of the few times it feels okay to do something a little different, have some fun with it, and hopefully support XGC at the same time.
 
@@ -26,3 +27,4 @@ This won’t be a perfectly continuous 24-hour stream. I’ll still need short b
 - Handling issues across platforms  
 
 I’ll be back as quickly as possible each time, and the goal is to keep things fun, active, and engaging all day.
+I'll update this as the day goes on - 
