@@ -1,4 +1,5 @@
 ## Ashes of the Damned
+<img width="940" height="491" alt="image" src="https://github.com/user-attachments/assets/0f45d5c7-ec76-4bca-b176-7669b582ea1a" />
 
 | Relic | Steps | Portal / Result | Status |
 |---|---|---|---|
