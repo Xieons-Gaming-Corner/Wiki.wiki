@@ -9,7 +9,7 @@
 [![TikTok Active](https://img.shields.io/badge/TikTok-@xieon__xgc_(Active)-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xieon_xgc)
 [![TikTok Archived](https://img.shields.io/badge/TikTok-XieonsGamingCorner_(Defunct)-808080?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@xieonsgamingcorner)
 
-**XGC Developed/In Development Bots (Various Platforms**
+**XGC Bots (Various Dev Stages/Platforms)**
 [![Twitch Bot](https://img.shields.io/badge/Twitch_Bot-SusSpore-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/SusSpore)
 [![Discord Bot](https://img.shields.io/badge/Discord_Bot-Aizen_Suske_XGC_BOT-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Xieon)
 [![Discord Bot](https://img.shields.io/badge/Discord_Bot-Aizen_Suske_XGC_BOT-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Xieon)
