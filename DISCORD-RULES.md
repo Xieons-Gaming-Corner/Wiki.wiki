@@ -253,43 +253,7 @@ XGC raids may appear on YouTube and Twitch streams. RMT websites, seller adverti
 - Ask staff before participating if you are unsure whether a Pokémon is permitted.
 - Contact staff for help replacing a problematic Pokémon.
 
-## Related Rules
-- [XGC Pokémon Modification Policy](https://discord.com/channels/829181609156411463/1393159631693549638)
-- [Bot Rules](https://discord.com/channels/829181609156411463/1148499338482421781)
-- [Support Tickets](https://discord.com/channels/829181609156411463/1155134797002330223)
 
----
-
-## 📎 Policy Resources
-- [Bot Downtime & Feature Release Conduct](https://discord.com/channels/829181609156411463/1079931663347367967/1339347429459365978)
-- [Discord Native POIs](https://discord.com/channels/829181609156411463/1339347138576121877/1339347145341276262)
-- [Inappropriate IGNs, Nicknames & Usernames](https://discord.com/channels/829181609156411463/1350821527771152536)
-- [Leaking/Selling/Profiting From XGC Resources](https://discord.com/channels/829181609156411463/1079931663347367967/1283302479911718965)
-- [Fair Play & Sportsmanship Statement](https://discord.com/channels/829181609156411463/1354966253319487748/1354966261062434949)
-- [Pokémon GO Remote Raid Etiquette](https://discord.com/channels/829181609156411463/1402096515971027074)
-- [ROMs & Emulation](https://discord.com/channels/829181609156411463/1339346081376636988/1339346087001194516)
-- [Sarcasm and You](https://discord.com/channels/829181609156411463/1339346721829949440/1339346727681134685)
-- [Advertising & Physical Item Sales](https://discord.com/channels/829181609156411463/1442715479142563993/1442715490891071548)
-- [Self-Harm, Suicide & Empathy Policy](https://discord.com/channels/829181609156411463/1198638007889186826)
-- [XGC Pokémon Modification Policy](https://discord.com/channels/829181609156411463/1354966253319487748)
-- [Zalgo Policy](https://discord.com/channels/829181609156411463/1339349223736344607/1339349226299330600)
-- [Malicious or Damaging Actions](https://discord.com/channels/829181609156411463/1079931663347367967/1510480938033877052)
-
----
-
-## 💙 Our Commitment
-XGC balances innovation—including custom bots and accessibility tools—with integrity, safety, and fair play. We respect official competition rules while supporting a more accessible, skill-focused gaming community.
-
-Questions or concerns? Open a [Support Ticket](https://discord.com/channels/829181609156411463/1155134797002330223).
-
-**Dave / Xieon — Founder**
-
-## 🌐 Stay Connected
-- **Discord:** [discord.gg/Xieon](https://discord.gg/Xieon)
-- **X:** [@XieonGaming](https://x.com/XieonGaming)
-- **GitHub:** [Xieons-Gaming-Corner](https://github.com/Xieons-Gaming-Corner)
-- **Wiki:** [XGC Wiki](https://github.com/Xieons-Gaming-Corner/Wiki)
-- **YouTube:** [@Xieongaming](https://youtube.com/@Xieongaming)
-- **Twitch:** [Xieon](https://twitch.tv/Xieon)
-- **Kick:** [Xieon](https://kick.com/Xieon)
-- **Contact:** Open a [Support Ticket](https://discord.com/channels/829181609156411463/1155134797002330223) or DM [@XieonGaming on X](https://x.com/XieonGaming).
+## XGC Socials: 
+## Discord ``/socials`` command: [#📺➖xgc-socials](https://discord.com/channels/829181609156411463/1323506193506762825)
+All users in any channel of the XGC Discord can use the XGC Socials command which will give you a response only visiable to you that looks like this, clicking the desired button will tke you to that platform
