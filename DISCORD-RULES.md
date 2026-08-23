@@ -7,7 +7,8 @@ By participating, you agree to follow these rules and staff directions. We promo
 
 ━━━━━━━━━━━━━━━━━━━━
 
-## 📚 Table of Contents
+## 📚 Table of Contents 
+_**NOTE: These are Discord XGC Server Links that will bring you to the XGC Discord Server) - Use the Github Sidebar to navigate without leaving Github**_
 > 1. [Community Conduct](https://discord.com/channels/829181609156411463/1541131006969520330)
 > 2. [Safety & Empathy](https://discord.com/channels/829181609156411463/1541131006969520330)
 > 3. [Pokémon Activities & Fair Play](https://discord.com/channels/829181609156411463/1541131006969520330)
