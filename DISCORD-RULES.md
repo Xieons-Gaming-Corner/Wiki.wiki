@@ -1,8 +1,8 @@
 # 📜 Xieon's Gaming Corner (XGC) Community Rules
-> **Last updated:** August 23, 2026, 1:15 PM ET  
+> **Last updated:** August 23, 2026, 1:48 PM ET  
 > **Maintained by:** @xieon1 / @Xieon's Gaming Corner
 
-Welcome to **Xieon's Gaming Corner (XGC)**—a community for Pokémon and gaming enthusiasts built on inclusivity, fairness, and fun. These rules apply across XGC Discord spaces, bots, partnered-community interactions, and official XGC events.
+Welcome to **Xieon's Gaming Corner (XGC)**—a community for Pokémon and gaming enthusiasts built on inclusivity, fairness, and fun. These rules apply across XGC Discord spaces, bots, partnered-community interactions, official XGC events, streams on any platform, and member-to-member communication including DMs.
 
 By participating, you agree to follow these rules and staff directions. XGC supports integrity, sportsmanship, accessibility, and skill-based competition while respecting official game, platform, and tournament requirements.
 
@@ -27,10 +27,11 @@ By participating, you agree to follow these rules and staff directions. XGC supp
 14. [Zalgo & Disruptive Text](#14-zalgo--disruptive-text)
 15. [Streaming & Content Creation](#15-streaming--content-creation)
 16. [Linked Roles](#16-linked-roles)
-17. [Enforcement & Safety](#17-enforcement--safety)
-18. [Illegal or Advertised Pokémon](#illegal-or-advertised-pokémon-policy)
-19. [Policy Resources](#policy-resources)
-20. [Stay Connected](#stay-connected)
+17. [Anti-Doxxing & Real-World Privacy](#17-anti-doxxing--real-world-privacy)
+18. [Enforcement & Safety](#18-enforcement--safety)
+19. [Illegal or Advertised Pokémon](#illegal-or-advertised-pokémon-policy)
+20. [Policy Resources](#policy-resources)
+21. [Stay Connected](#stay-connected)
 
 ---
 
@@ -48,7 +49,6 @@ By participating, you agree to follow these rules and staff directions. XGC supp
 - Serious safety violations may result in immediate removal from XGC.
 
 ## 3. Pokémon Activities & Fair Play
-
 ### Trading
 - Be honest about what you trade. Scamming is prohibited.
 - Disclose modified Pokémon to trade partners before completing a trade.
@@ -96,14 +96,19 @@ By participating, you agree to follow these rules and staff directions. XGC supp
 - Submit ban appeals through tickets, not public channels.
 
 ## 8. Age, Verification & Content
-
-### Minimum Age
+### Minimum Age & Reporting Requirement
 - You must be at least **13 years old** and meet Discord’s Terms of Service plus any applicable local age requirements.
-- Age-related violations may result in immediate removal.
+- Age-related violations may result in immediate removal from XGC Discord, bots, raids, events, and all other XGC services.
+- If you know or reasonably believe that someone using XGC is under 13, report it to staff **immediately** through [Support Tickets](https://discord.com/channels/829181609156411463/1155134797002330223).
+- Do not confront, expose, harass, or publicly identify the person.
+- Do not investigate or request personal information from them.
+- Provide staff with any relevant message links, usernames, timestamps, or evidence you already have.
+- Staff will handle reports privately and take appropriate action.
+- Knowingly concealing a credible underage-user concern, encouraging an underage user to remain, or helping them evade age requirements may be treated as complicity and can result in removal from all XGC services.
 
 ### Verification
 - Staff must complete phone verification and use 2FA where required.
-- Phone verification for members may be optional unless a role, channel, or safety requirement says otherwise.
+- Phone verification for members may be optional unless a role, channel, or safety requirement states otherwise.
 
 ### Content Standards
 - General channels are PG-13 unless marked otherwise.
@@ -112,7 +117,6 @@ By participating, you agree to follow these rules and staff directions. XGC supp
 - Do not post NSFW content outside designated spaces.
 
 ## 9. Giveaways & Tournaments
-
 ### Giveaways
 - Claim prizes through a ticket within **48 hours**, unless an announcement states otherwise.
 - Unclaimed prizes may be rerolled.
@@ -163,7 +167,48 @@ By participating, you agree to follow these rules and staff directions. XGC supp
 - Read about [Discord Linked Roles](https://support.discord.com/hc/en-us/articles/8063233404823).
 - Eligibility and benefits can change; check current XGC announcements.
 
-## 17. Enforcement & Safety
+## 17. Anti-Doxxing & Real-World Privacy
+> **Effective immediately**
+
+XGC has zero tolerance for doxxing, privacy invasion, or sharing another person’s real-world information without the **explicit consent of every individual involved**.
+
+This rule applies to XGC’s Discord server, bots, raids, events, streams on **any platform**, partnered communities, and direct member-to-member communication—including DMs.
+
+### Prohibited Information & Conduct
+Do not share, request, collect, guess, post, threaten to post, or pressure someone to provide another person’s:
+- Real name, home address, school, workplace, phone number, email address, IP address, or social-media account.
+- GPS coordinates, live location, usual locations, travel plans, or location-identifying images/details.
+- Family information, private photos, financial information, legal information, or any other identifying personal details.
+- Information intended to identify, locate, contact, target, intimidate, harass, or endanger someone offline.
+
+### Pokémon GO & Location Safety
+General discussion of Pokémon GO spoofing is allowed where appropriate. Do **not** use Pokémon GO discussion to obtain or share another member’s real-world location.
+
+The following are prohibited:
+- Asking members to meet in person through XGC without explicit staff-approved event context.
+- Asking for GPS coordinates, a home address, school, workplace, exact raid location, or live location.
+- Pressuring someone to reveal where they play, live, travel, or regularly visit.
+- Sharing another player’s location, screenshots, map details, or identifying information without explicit consent.
+
+XGC includes minors and members who deserve to participate safely. Protect each other’s privacy at all times.
+
+### Enforcement
+Doxxing, attempted doxxing, threats to dox, or seeking real-world information without consent will result in a **permanent ban** from XGC, its bots, raids, events, and services.
+- There are no warnings for doxxing or credible attempts to dox.
+- Deleting a message does not erase the violation.
+- Do not retaliate against anyone who reports a privacy concern.
+
+### If This Happens to You
+If you are doxxed, threatened with doxxing, pressured to share personal information, or see this happen to someone else, **contact XGC staff immediately**.
+
+Preserve evidence where safe to do so, including screenshots, usernames, timestamps, and message links. Report the situation through [Support Tickets](https://discord.com/channels/829181609156411463/1155134797002330223). Do not publicly repost personal information or confront the person involved.
+
+If someone may be in immediate physical danger, contact local emergency services immediately.
+
+### Reporting & Escalation
+Where appropriate, XGC may preserve available evidence and report credible threats, harassment, privacy violations, or resulting harm to Discord, relevant platforms, and local law enforcement.
+
+## 18. Enforcement & Safety
 - Staff may issue reminders, warnings, feature restrictions, bot bans, temporary bans, or permanent bans based on evidence, context, intent, severity, and community safety.
 - Do not retaliate against anyone who reports a concern.
 - Do not organize or encourage harassment, brigading, doxxing, threats, stalking, or real-world targeting.
