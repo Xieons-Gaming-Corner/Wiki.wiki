@@ -9,6 +9,5 @@
 
 [![Twitch Bot](https://img.shields.io/badge/Twitch_Bot-SusSpore-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/SusSpore)
 [![Discord Bot](https://img.shields.io/badge/Discord_Bot-Aizen_Suske_XGC_BOT-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/discovery/applications/1105710749545926676/store)
-[![Discord Bot](https://img.shields.io/badge/Discord_Bot-Project_Phoenix-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/discovery/applications/1283043896334618667/store)
 [![GitHub](https://img.shields.io/badge/GitHub-Xieons_Gaming_Corner-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xieons-Gaming-Corner)
 [![XGC Wiki](https://img.shields.io/badge/Wiki-XGC_GitHub_Wiki-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Xieons-Gaming-Corner/Wiki)
