@@ -173,6 +173,52 @@ By participating, you agree to follow these rules and staff directions. We promo
 
 ━━━━━━━━━━━━━━━━━━━━
 
+# Illegal or Advertised Pokémon Policy
+
+> **Effective immediately**
+
+Xieon’s Gaming Corner (XGC) does not allow hacked, botted, illegal, or seller-advertised Pokémon in XGC raids.
+
+This includes Pokémon with visible nicknames, Original Trainer (OT) names, tags, or other identifiers that promote:
+
+- RMT services or Pokémon-selling websites
+- Discord servers, social-media accounts, or seller tags
+- Commercial Pokémon services or advertisements
+- Any content intended to advertise or direct users to outside sellers
+
+## Enforcement
+
+Bringing prohibited Pokémon into an XGC raid may result in an immediate ban from future raids and removal from the XGC Discord server.
+
+Warnings are not guaranteed. Staff will consider the situation, available evidence, and community safety when enforcing this policy.
+
+## Free Replacement Help
+
+If you received a questionable or improperly named Pokémon, contact staff before joining a raid.
+
+When possible, XGC can provide a clean, legal replacement through a free trade. Trade the problematic Pokémon to staff in exchange for an appropriate replacement, so you do not lose access to your Pokémon.
+
+## Why This Rule Exists
+
+XGC raids may appear on YouTube and Twitch streams. RMT websites, seller advertisements, commercial tags, and similar promotional content must not appear in our raids or community content.
+
+This policy protects the community, viewers, creators, and XGC platforms from unwanted advertisements and inappropriate content.
+
+## Member Requirements
+
+Before joining an XGC raid:
+
+- Use clean and legal Pokémon.
+- Do not use Pokémon with seller, RMT, website, social-media, or commercial-service advertising in their nickname, OT name, or visible tags.
+- Ask staff before participating if you are unsure whether a Pokémon is permitted.
+- Contact staff for help replacing a problematic Pokémon.
+
+## Related Rules
+
+- [XGC Pokémon Modification Policy](https://discord.com/channels/829181609156411463/1393159631693549638)
+- [Bot Rules](https://discord.com/channels/829181609156411463/1148499338482421781)
+- [Support Tickets](https://discord.com/channels/829181609156411463/1155134797002330223)
+
 ## 📎 Policy Resources
 > - [Bot Downtime & Feature Release Conduct](https://discord.com/channels/829181609156411463/1079931663347367967/1339347429459365978)
 > - [Discord Native POIs](https://discord.com/channels/829181609156411463/1339347138576121877/1339347145341276262)
