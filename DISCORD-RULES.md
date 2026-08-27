@@ -213,6 +213,29 @@ Doxxing, attempted doxxing, threats to dox, or seeking real-world information wi
 ---
 
 # Illegal or Advertised Pokémon Policy
+# Raid Nickname Advertising Rule
+
+**No Pokémon used in XGC raids may have nicknames that advertise Pokémon-selling websites, services, Discord servers, social media accounts, or other external promotions.**
+
+Using a Pokémon with a promotional nickname during a livestreamed raid will result in a temporary suspension from participating in Xieon’s Gaming Corner raids. This helps keep the stream, raid messages, and community free from unwanted advertising and spam.
+
+## Free Pokémon
+
+We provide free Pokémon for community members to use in raids. If you need a Pokémon without an advertising nickname, use one of the free Pokémon available through XGC rather than bringing a Pokémon named after a selling website or service.
+
+## Restoring Raid Access
+
+To request that your raid access be restored, type:
+
+```text
+!unban
+```
+
+in Twitch chat and follow any instructions from staff.
+
+Repeated violations, attempts to bypass the rule, or inappropriate nickname content may result in longer or permanent raid restrictions.
+
+[Staff Link for these Pokemon](https://discord.com/channels/829181609156411463/1110614702758842499/1542507934825717905)
 > **Effective immediately**
 
 XGC does not allow hacked, botted, illegal, or seller-advertised Pokémon in XGC raids. This includes Pokémon with visible nicknames, Original Trainer (OT) names, tags, or identifiers promoting:
