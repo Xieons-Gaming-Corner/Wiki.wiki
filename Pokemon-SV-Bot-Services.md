@@ -1,4 +1,7 @@
 # Resources: 
+> * <img width="2740" height="1440" alt="image" src="https://github.com/user-attachments/assets/633ad529-7ceb-4227-bd83-ed8df5b29957" />
+
+
 > * Pokemon Showdown - "Showdown Set" - [Official Generator Tool](https://play.pokemonshowdown.com/teambuilder)
 This is a great resource. PkHex is a deep dependency , and it uses Pokemon Showdown Style Sets - as such do most bots. You can use this tool to create correctly formatted Showdown Set Syntax to use with XGC's Raid & Trade Bots to requests Pokemon, or set the partner Pokemon for a raid. This is not how you request a raid, but is used for requesting trades, or setting the raid bots partner for the raid you have already requested. 
 
