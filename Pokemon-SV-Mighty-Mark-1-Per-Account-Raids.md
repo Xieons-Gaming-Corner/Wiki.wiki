@@ -1,3 +1,8 @@
+# Pokemon S/V 7* Mighty Mark Raid Pokemon:
+Example image of sampling of past raid bosses: 
+> * <img width="416" height="287" alt="image" src="https://github.com/user-attachments/assets/27805242-44a8-48f1-bc92-86476a40ce3f" />
+
+
 ```markdown
 | #  | Pokémon / form     | Event Tera Type |
 | -- | ------------------ | --------------- |
