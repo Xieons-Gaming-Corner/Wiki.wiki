@@ -190,7 +190,7 @@ They both laughed, the sound echoing faintly against the boarded windows. For a 
 “Y’know,” he added, “I heard a rumor. After that big energy spike a while back—the one the League still won’t talk about—Rocket’s systems started glitching all over Kanto. Their whole network got tagged with this same name. **XIEON**.”
 
 “Urban legend,” the other said, though his tone had more curiosity than certainty. “Like MissingNo. Or a shiny Porygon that just *appears* without spending a million coins at the Game Corner.”
-
+p
 “Yeah, maybe.” The first trainer smiled. “Still… if someone’s out there messing with Rocket, freeing Pokémon, and turning their hideouts into gamer arcades?” He nodded at the tag. “I hope they keep it up.”
 
 A breeze kicked up, rippling the edges of the old posters plastered to the door. For just a heartbeat, the blue paint seemed to shimmer, like circuitry catching moonlight from a sky not yet dark.
@@ -202,3 +202,6 @@ The two trainers moved on with the rest of the crowd, already talking about wher
 Behind them, over the faded word **ROCKET**, the new name watched like a quiet promise:
 
 > **XIEON’S GAMING CORNER**
+
+# REAL LIFE LORE:
+Xieon's Gamong Corner was named as a play on words of the Gaming Corner in Celadon City from the Gen 1 (Red/Blue/Green/Yellow) Pokemon Games as played by Xieon (XGC's Owner - whenn they first were released in the US many many years ago...
