@@ -4,6 +4,9 @@
 > * Xieon's Gaming Corner & Lunala
 > * **Story logged by <@1343569665758330940> Xieon's Gaming Corner**
 > * Original Concept Artwork & Story Drafting by Xieon of [Xieon's Gaming Corner](https://discord.gg/xieon)
+> * [Xieon's Gaming Corner Community Discord](https://discord.gg/xieon) 
+> * [![Discord Widget](https://discord.com/api/guilds/829181609156411463/widget.png?style=banner2)](https://discord.gg/Xieon)
+
 
 
 ## Chapter 1: Midnight Over Aether Station
