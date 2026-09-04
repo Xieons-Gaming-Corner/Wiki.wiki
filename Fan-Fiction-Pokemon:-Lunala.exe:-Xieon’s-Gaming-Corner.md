@@ -160,7 +160,7 @@ They were both—and together, they were just getting started.
 
 ---
 
-# Chapter 11: A New Name Over Neon
+## Chapter 11: A New Name Over Neon
 
 The afternoon crowds of **Celadon City** flowed like a lazy river down the main avenue, past ramen stalls, flower shops, and the old, shuttered casino that used to hum with slot-machine jingles.
 
