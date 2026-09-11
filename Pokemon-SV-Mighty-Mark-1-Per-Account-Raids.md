@@ -1,8 +1,38 @@
-# Pokemon S/V 7* Mighty Mark Raid Pokemon:
+# Pokémon S/V 7* Mighty Mark Raid Pokémon:
 Example image of sampling of past raid bosses: 
 > * <img width="416" height="287" alt="image" src="https://github.com/user-attachments/assets/27805242-44a8-48f1-bc92-86476a40ce3f" />
 
+## 7★ Mighty Mark Raid Boss
+### Rough Drop Odds
+On a truly random 7* seed - without knowing the rewards in advance the drop rate table is below: 
 
+### Guaranteed First-Clear Reward
+- 1× Ability Patch — **Only once**
+
+### Bonus Drops
+- 16% — 5× Exp. Candy L
+- 13% — 3× Exp. Candy L
+- 8% — 2× Rare Candy
+- 5% — 2× Exp. Candy XL
+- 8% — 5× Zinc
+- 8% — 2× Star Piece
+- 2% — 1× Comet Shard
+- 5% — 2× Nugget
+- 3% — 1× Modest Mint
+- 5% — 1× PP Up
+- 4% — 1× Bottle Cap
+- 5% — 20× Tera Shard
+- 2% — 1× Ability Capsule
+- 1% — 1× Ability Patch
+- 3% — 1× Sweet Herba Mystica
+- 3% — 1× Salty Herba Mystica
+- 3% — 1× Sour Herba Mytica
+- 3% — 1× Bitter Herba Mystica
+- 3% — 1× Spicy Herba Mystica
+
+> Note: These are rough individual bonus-drop odds. Multiple bonus drops may be awarded in one 7★ raid, so the listed percentages do not need to equal 100%.
+
+## To Date SV 7* Bosses
 ```markdown
 | #  | Pokémon / form     | Event Tera Type |
 | -- | ------------------ | --------------- |
@@ -12,12 +42,12 @@ Example image of sampling of past raid bosses:
 | 4  | Pikachu            | Water           |
 | 5  | Decidueye          | Flying          |
 | 6  | Samurott           | Bug             |
-| 7  | Typhlosion         | Ghost           |
+| 7  | Typhlosion(Mini)   | Ghost           |
 | 8  | Inteleon           | Ice             |
 | 9  | Chesnaught         | Rock            |
 | 10 | Delphox            | Fairy           |
 | 11 | Rillaboom          | Normal          |
-| 12 | Mewtwo             | Psychic         |
+| 12 | Mewtwo*            | Psychic         |
 | 13 | Mew*               | Psychic         |
 | 14 | Hisuian Decidueye  | Grass           |
 | 15 | Hisuian Typhlosion | Fire            |
@@ -60,12 +90,14 @@ Example image of sampling of past raid bosses:
 | 52 | Annihilape         | Ghost           |
 | 53 | Farigiraf          | Fairy           |
 | 54 | Kingambit          | Dark            |
-_ Additional 1 catch per accounnt pokemon_
-_ Do not have the mighty mark _
-_ You can only catch either Walking Wake or Iron Leaves _
-_ Depending on your version _
+| 55 | Meowscarada        | Grass           |
+__ Additional 1 catch per account Pokémon__
+__ Do not have the mighty mark __
+__ You can only catch either Walking Wake or Iron Leaves Depending on your version __
+| X0 | Mew*               | Random 18types  | 
 | X1 | Shiny Rayquaza     | Dragon          |
 | X2 | Walking Wake       | Water           |
 | X3 | Iron Leaves        | Psychic         |
-* Mew is special - to recieve the mighty mark on the distribution Mew
-You must have beaten the Mighty Mark Mewtwo with it```
+* Mewtwo will have the mighty mark regardless what Pokemon you defeat it with - 
+* Mew is special - to receive the mighty mark on the distribution Mew
+You must have beaten the Mighty Mark Mewtwo with it (Note: This will work on ANY Mew, not only the free one that was distributed```
