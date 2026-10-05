@@ -1,14 +1,44 @@
 # XGC Twitch Bot — SusSpore
 
-`SusSpore` is XGC’s in-house Twitch.tv bot.
+`SusSpore` is XGC’s in-house Twitch.tv bot. [SusSpore on Twitch](https://twitch.tv/SusSpore)
 
 ## Commands
 
 | Command | Alias | Description |
 |---|---|---|
+| ``^^flip`` | `` `` | Flip a Coin - ``Heads`` or ``Tails`` |
 | `^^pokedex <number or name>` | `^^dex` | Look up a Pokémon by National Dex number or name |
 
 ---
+<details>
+<summary><strong>Flip— <code>^^flip</code></strong></summary>
+
+<br>
+
+Flip a Coin
+## Syntax
+
+```text
+^^flip
+```
+
+## Input -> Output
+When used in [Xieon's Twitch Chat](https://twitch.tv/Xieon) when XGC's Twitch Bot [SusSpore](https://twitch.tv/SusSpore) is online:
+
+```text
+^^flip -> {RESULT}
+
+RESULT =
+- heads (50% outcome based on RNG)
+- tails (50% outcome based on RNG)
+```
+
+
+### NOTES:
+Results in a ``heads`` or ``tails`` randomly decided with probabilities of each at 50%. To use RNG to pick from more than two outcomes, or with weighted odds use either ``^^spin`` or ``^^roll`` (Currently only D20 Dice Rolls Are Supported)
+
+
+</details>
 
 <details>
 <summary><strong>Pokédex — <code>^^pokedex</code></strong></summary>
