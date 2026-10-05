@@ -6,48 +6,57 @@
 
 | Command | Alias | Description |
 |---|---|---|
-| ``^^flip`` | `` `` | Flip a Coin - ``Heads`` or ``Tails`` |
+| `^^flip` | — | Flip a coin: `Heads` or `Tails` |
 | `^^pokedex <number or name>` | `^^dex` | Look up a Pokémon by National Dex number or name |
 
 ---
+
 <details>
-<summary><strong>Flip— <code>^^flip</code></strong></summary>
+<summary><strong>Flip — <code>^^flip</code></strong></summary>
 
 <br>
 
-Flip a Coin
-### Syntax
+Flip a coin.
+
+**Syntax**
 
 ```text
 ^^flip
 ```
 
-### Input -> Output
-When used in [Xieon's Twitch Chat](https://twitch.tv/Xieon) when XGC's Twitch Bot [SusSpore](https://twitch.tv/SusSpore) is online:
+**Input → Output**
+
+When used in [Xieon's Twitch Chat](https://twitch.tv/Xieon) while [SusSpore](https://twitch.tv/SusSpore) is online:
 
 ```text
-^^flip -> {RESULT}
-
-RESULT =
-- heads (50% outcome based on RNG)
-- tails (50% outcome based on RNG)
+^^flip → Heads
 ```
 
+Possible results:
 
-### NOTES:
-Results in a ``heads`` or ``tails`` randomly decided with probabilities of each at 50%. To use RNG to pick from more than two outcomes, or with weighted odds use either ``^^spin`` or ``^^roll`` (Currently only D20 Dice Rolls Are Supported)
+```text
+Heads
+Tails
+```
 
+**Notes**
+
+- `Heads` and `Tails` each have a 50% chance.
+- Use `^^spin` or `^^roll` when you need more than two possible outcomes.
+- `^^roll` currently supports D20 rolls only.
 
 </details>
+
+---
 
 <details>
 <summary><strong>Pokédex — <code>^^pokedex</code></strong></summary>
 
 <br>
 
-Look up a Pokémon by its National Pokédex number or its name.
+Look up a Pokémon by National Pokédex number or name.
 
-### Syntax
+**Syntax**
 
 ```text
 ^^pokedex <Pokédex number or Pokémon name>
@@ -59,7 +68,7 @@ Short alias:
 ^^dex <Pokédex number or Pokémon name>
 ```
 
-### Search by Dex Number
+**Search by Dex Number**
 
 ```text
 ^^pokedex 1
@@ -67,7 +76,7 @@ Short alias:
 ^^pokedex #0001
 ```
 
-All three examples return Bulbasaur.
+All three searches return Bulbasaur.
 
 ```text
 ^^pokedex 84
@@ -81,7 +90,7 @@ Returns Doduo.
 
 Returns Pikachu.
 
-### Search by Pokémon Name
+**Search by Pokémon Name**
 
 ```text
 ^^pokedex Bulbasaur
@@ -98,7 +107,7 @@ Name searches are case-insensitive:
 ^^pokedex PiKaChU
 ```
 
-### Example Responses
+**Example Responses**
 
 ```text
 @Viewer | #0001 Bulbasaur | Type: Grass / Poison
@@ -107,7 +116,7 @@ Name searches are case-insensitive:
 @Viewer | #0025 Pikachu | Type: Electric
 ```
 
-### Supported Formats
+**Supported Formats**
 
 | Search Type | Example |
 |---|---|
@@ -117,7 +126,7 @@ Name searches are case-insensitive:
 | Pokémon name | `^^pokedex Pikachu` |
 | Alias command | `^^dex Pikachu` |
 
-### Not Found
+**Not Found**
 
 If no result is found, SusSpore replies with a message similar to:
 
@@ -127,7 +136,7 @@ If no result is found, SusSpore replies with a message similar to:
 
 Check the spelling or search by National Dex number.
 
-### Notes
+**Notes**
 
 - Pokémon names are case-insensitive.
 - The command shows a secondary type when one exists.
