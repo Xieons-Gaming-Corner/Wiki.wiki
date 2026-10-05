@@ -10,6 +10,7 @@
 | `^^pokedex <number or name>` | `^^dex` | Look up a Pokémon by National Dex number or name |
 
 ---
+### FLIP
 
 <details>
 <summary><strong>Flip — <code>^^flip</code></strong></summary>
@@ -48,6 +49,7 @@ Tails
 </details>
 
 ---
+### POKEDEX
 
 <details>
 <summary><strong>Pokédex — <code>^^pokedex</code></strong></summary>
