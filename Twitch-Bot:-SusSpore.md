@@ -16,13 +16,13 @@
 <br>
 
 Flip a Coin
-## Syntax
+### Syntax
 
 ```text
 ^^flip
 ```
 
-## Input -> Output
+### Input -> Output
 When used in [Xieon's Twitch Chat](https://twitch.tv/Xieon) when XGC's Twitch Bot [SusSpore](https://twitch.tv/SusSpore) is online:
 
 ```text
