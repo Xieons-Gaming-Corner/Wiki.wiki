@@ -52,4 +52,239 @@
 |---|---|---|---|
 | Rocket Relic | Reach round 20 in classic Nuketown, brain rot the last dog, pet it, then deploy a dog support streak in destroyed Nuketown. | Trial portal appears in the greenhouse upstairs in past Nuketown. | Confirmed |
 | Grim relic | Complete the Nuketown dog setup and other trial conditions. | Portal appears in the green house bedroom in past Nuketown. | Partial |
-| Relic 3 |  |  | Missing source |
+| Relic 3 |  |  | Missing source |  
+
+## Astra malorum super ee combined steps 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Here’s one integrated route: build the <strong>LGM-1</strong>, use the downtime between O.S.C.A.R. spawns to advance the main quest and toy setup, then reach Mars and finish the Caltheris toy without starting the boss fight.</p><p>One correction to my previous guide: <strong>the Archive bookshelf/bust puzzle is required to lower the ladder and obtain Neptune</strong>. I skipped that earlier; it’s included below.<span>[<a href="https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest">callofduty.fandom</a>]</span></p><h2>1. Open the map and prepare</h2><p>The ordering below combines the two quest chains; it isn’t a fixed-round speedrun. <strong>Main</strong> means main-quest progression, <strong>Toy</strong> means Super EE progression, and <strong>Shared</strong> helps both.</p><h3>Starting requirements</h3><ul><li>Have the main Easter eggs completed beforehand to qualify for the Super EE toy quest.</li><li>Do the toy quest in one session—<strong>don’t save and quit</strong> midway.</li><li>You’ll need explosives, one <strong>LT53 Kazimir</strong>, and later <strong>two Shock Charges</strong>.<span>[<a href="https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/">gamerant</a>]</span></li></ul><h3>Unlock Pack-a-Punch — Shared</h3><ol><li>Open the route through <strong>Luminarium → Abyssal Rim → Observatory Dome</strong>.</li><li>Collect the <strong>Harmonic Component in Luminarium</strong>. Its exact spot varies; look on the floor near a corpse and follow the waypoint.</li><li>Interact with the <strong>Harmonic Oculus/organ in Observatory Dome</strong>.</li><li>Collect the second <strong>Harmonic Component in Machina Astralis</strong>, following its waypoint.</li><li>Return to the Oculus, hold interact to install the components, then interact again.</li><li>Defend it for approximately <strong>45 seconds</strong> to unlock Pack-a-Punch.</li><li>Pack-a-Punch your regular gun once and equip <strong>Cryo Freeze</strong> at an Arsenal.<span>[<a href="https://www.ign.com/wikis/call-of-duty-black-ops-7/How_to_Pack-a-Punch_in_Astra_Malorum">ign</a>]</span><span>[<a href="https://www.ign.com/wikis/call-of-duty-black-ops-7/How_to_Get_the_LGM-1_Wonder_Weapon_in_Astra_Malorum">ign</a>]</span></li></ol><h3>Collect parts while opening routes</h3>
+Item | How to obtain it
+-- | --
+Damaged Drone | Shoot down one of O.S.C.A.R.’s flying UFO drones and collect the dropped part.
+Car Battery | Shoot Ol’ Tessie at Crash Site with your packed gun. Guides describe the hood/gearshift area; collect the battery once it pops out.
+Aberrant Wiring | Find the blinking outdoor lamp post, shoot it with your packed gun, and collect the wiring.
+Three Absolute Zero Fragments | Shoot three outdoor purple Aether crystals with your Cryo Freeze gun; collect one fragment from each.
+
+<p>A short flash is a dot; a long flash is a dash.<span>[<a href="https://allthings.how/black-ops-7-zombies-astra-malorum-super-easter-egg-guide-caltheris-toy/">allthings</a>]</span></p><ol start="5"><li>Let the object drop and the UFO collect it before attempting the next.</li><li>Repeat until it has collected <strong>all four objects</strong>.</li><li>If you waste your wisps, return for more after advancing the round.</li><li>Collect the <strong>green alien toy</strong> dropped by the UFO.<span>[<a href="https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/">gamerant</a>]</span></li></ol><p>Some reports say object order isn’t required, but following the Morse code avoids unnecessary failed attempts.<span>[<a href="https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/">gamerant</a>]</span><span>[<a href="https://x.com/MmmmDoughnuts21/status/2101676504291651927">x</a>]</span></p><h3>Exchange and finish</h3><ol><li>Return to <strong>Crash Site</strong>.</li><li>Interact with the opened toy box to exchange the green alien for <strong>Toy Caltheris</strong>.</li><li>Wait for an exfil opportunity and start it.</li><li>Kill the <strong>HVT</strong> during the exfil sequence; Toy Caltheris appears floating in the phone booth.</li><li>Successfully leave through the exfil to finish this toy objective. <strong>You do not need to fight Caltheris.</strong><span>[<a href="https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/">gamerant</a>]</span></li></ol></body></html><!--EndFragment-->
+</body>
+</html>Here’s one integrated route: build the **LGM-1**, use the downtime between O.S.C.A.R. spawns to advance the main quest and toy setup, then reach Mars and finish the Caltheris toy without starting the boss fight.
+
+One correction to my previous guide: **the Archive bookshelf/bust puzzle is required to lower the ladder and obtain Neptune**. I skipped that earlier; it’s included below. [[callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+## 1. Open the map and prepare
+
+The ordering below combines the two quest chains; it isn’t a fixed-round speedrun. **Main** means main-quest progression, **Toy** means Super EE progression, and **Shared** helps both.
+
+### Starting requirements
+
+- Have the main Easter eggs completed beforehand to qualify for the Super EE toy quest.
+- Do the toy quest in one session—**don’t save and quit** midway.
+- You’ll need explosives, one **LT53 Kazimir**, and later **two Shock Charges**. [[gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)
+
+### Unlock Pack-a-Punch — Shared
+
+1. Open the route through **Luminarium → Abyssal Rim → Observatory Dome**.
+2. Collect the **Harmonic Component in Luminarium**. Its exact spot varies; look on the floor near a corpse and follow the waypoint.
+3. Interact with the **Harmonic Oculus/organ in Observatory Dome**.
+4. Collect the second **Harmonic Component in Machina Astralis**, following its waypoint.
+5. Return to the Oculus, hold interact to install the components, then interact again.
+6. Defend it for approximately **45 seconds** to unlock Pack-a-Punch.
+7. Pack-a-Punch your regular gun once and equip **Cryo Freeze** at an Arsenal. [[ign](https://www.ign.com/wikis/call-of-duty-black-ops-7/How_to_Pack-a-Punch_in_Astra_Malorum)](https://www.[ign](https://www.ign.com/wikis/call-of-duty-black-ops-7/How_to_Get_the_LGM-1_Wonder_Weapon_in_Astra_Malorum).com/wikis/call-of-duty-black-ops-7/How_to_Pack-a-Punch_in_Astra_Malorum)
+
+### Collect parts while opening routes
+
+| Item | How to obtain it |
+|---|---|
+| Damaged Drone | Shoot down one of O.S.C.A.R.’s flying UFO drones and collect the dropped part. |
+| Car Battery | Shoot Ol’ Tessie at Crash Site with your packed gun. Guides describe the hood/gearshift area; collect the battery once it pops out. |
+| Aberrant Wiring | Find the blinking outdoor lamp post, shoot it with your packed gun, and collect the wiring. |
+| Three Absolute Zero Fragments | Shoot three outdoor purple Aether crystals with your Cryo Freeze gun; collect one fragment from each. |
+
+These four item types enable the LGM-1 trap sequence. [[callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+While passing **Luminarium, Machina Astralis, and Archive of Orbis**, record each planet-direction note you find. You’ll use all three for the teleporter puzzle later. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+## 2. Build LGM-1 and multitask
+
+You need **three separate O.S.C.A.R. trap kills** for the LGM-1. The traps can be completed in any order; the route below starts with the telescope because you also need it for both quests. [[ign](https://www.ign.com/wikis/call-of-duty-black-ops-7/How_to_Get_the_LGM-1_Wonder_Weapon_in_Astra_Malorum)](https://www.ign.com/wikis/call-of-duty-black-ops-7/How_to_Get_the_LGM-1_Wonder_Weapon_in_Astra_Malorum)
+
+### Telescope trap — Shared
+
+1. In **Observatory Dome**, interact with the Harmonic Oculus.
+2. Find the smoking panel/valve and shoot it.
+3. Quickly shoot the next smoking panel as it activates. Complete **five total**, one active at a time.
+4. If the sequence fails, restart it; you may need to advance the round.
+5. Bring O.S.C.A.R. beneath the telescope.
+6. Use the Oculus telescope and center its crosshair on the **Sun**, the bright orange circle.
+7. Keep O.S.C.A.R. in the resulting beam until it kills him. [ign](https://www.ign.com/wikis/call-of-duty-black-ops-7/How_to_Get_the_LGM-1_Wonder_Weapon_in_Astra_Malorum)
+
+While you have telescope access, locate **Mars** and write down its four-digit coordinates for the main quest. [[callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Electro-Volt trap — Shared
+
+1. Bring another O.S.C.A.R. to **Luminarium**.
+2. Interact with the trap switch to install the **Damaged Drone, Aberrant Wiring, and Car Battery**.
+3. Activate the modified **Electro-Volt Projector**.
+4. Keep O.S.C.A.R. inside the room until the overcharge finishes and kills him. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Rocket trap — Shared
+
+1. Bring another O.S.C.A.R. to **Museum Infinitum**.
+2. Interact with the rocket console to install the **Absolute Zero Fragments** and activate the trap.
+3. Keep him in the rocket’s thruster beam until he dies.
+4. After all three distinct trap kills, collect the **LGM-1** from the final O.S.C.A.R. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Between O.S.C.A.R. spawns — Main
+
+Starting on **round 10**, listen to an O.S.C.A.R. **before killing it**:
+
+1. Follow behind it, approximately **20–30 meters away**, without attracting its attention.
+2. Enable subtitles and wait for the recording that names **three planets**.
+3. Record them in their spoken order.
+4. Convert them using this table. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+| Mercury | Venus | Earth | Mars | Jupiter | Saturn | Uranus | Neptune |
+|---|---|---|---|---|---|---|---|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+
+For example, **Earth → Mercury → Mars** becomes `314`. Enter your code at the Observatory Dome terminal, then collect the **key from the corpse in the opened lift**. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+If you’re not yet on round 10, finish available LGM-1 work first; listen to a later O.S.C.A.R. before using it for the toy-box turret kill.
+
+## 3. Open box and prepare Mars
+
+### Prepare Thurston’s brain — Main
+
+1. Use the key on the **cryopod in Machina Astralis**.
+2. Visit **Museum Infinitum**, break the Rock Saw’s glass display, and collect the saw.
+3. Return to the cryopod and interact with Thurston’s head to collect his brain.
+4. Put it into the **Perfusion Machine in Luminarium**.
+5. Interact again and defend the machine during the lockdown.
+6. Collect the machine and install it beside the **Machina Astralis teleporter**.
+7. Write down the **book titles/words displayed by the machine**. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Lower the Archive ladder — Main
+
+1. Go to **Archive of Orbis**.
+2. Inspect the bookshelves associated with each of the **three female busts**.
+3. Count how many titles in each bust’s shelves match the teleporter machine’s list.
+4. Interact with each bust that many times.
+5. Once the ladder drops, climb it and collect **Neptune**.
+6. Install Neptune in the solar-system model upstairs in **Machina Astralis**. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Set the destination — Main
+
+1. Use your three planet-direction notes.
+2. Shoot each corresponding planet in the solar-system model until it matches its note.
+3. Use the **compass around the Sun model**, not your player’s facing direction.
+4. Enter the **four-digit Mars coordinates** you recorded at the telescope.
+5. Confirm that the machine identifies the destination as Mars. **Hold off on rebooting the portal until the toy setup below is done.** [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Bring down the toy box — Toy
+
+1. Find the floating toy box outside **Luminarium**, around the back of the Jugger-Nog area.
+2. Hit it with an explosive; find it at its next floating position toward spawn and hit it again.
+3. Once it reaches **Crash Site near Ol’ Tessie**, throw an **LT53 Kazimir beneath it** to pull it to the ground.
+4. It remains locked/electrified for now. [gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)
+
+### Install the turret — Toy
+
+1. At **Abyssal Rim**, look north behind **Wisp Tea** for the floating rock outside the map.
+2. Hit the rock with an explosive.
+3. Run and wall-jump toward it to enter the low-gravity sequence.
+4. Collect the **DG-2 Turret Barrel**.
+5. Install it on the back of **Ol’ Tessie at Crash Site**.
+6. Weaken a fresh O.S.C.A.R. with your weapons, but get the **final blow with Tessie’s DG-2 turret**.
+7. The toy box opens. This kill is separate from the three LGM-1 trap kills. [gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)
+
+### Scan the UFO — Toy
+
+Melee these **five grandfather clocks in quick succession**:
+
+| Area | Clock location |
+|---|---|
+| Museum Infinitum | Behind Speed Cola |
+| Luminarium | Corner near the east entrance |
+| Archive of Orbis | Between its entrance and Stamin-Up |
+| Machina Astralis | First-floor east corner |
+| Machina Astralis | Ground floor beside the Perfusion Machine |
+
+These are the clock side-quest locations. [game8](https://game8.co/games/Call-of-Duty-Black-Ops-7/archives/569851)
+
+Once time slows:
+
+1. You have **60 seconds** to reach the Observatory telescope.
+2. Look near **DEC 50, 58** for the moving UFO.
+3. Keep the crosshair on it until it stops and scans you, then flies away. [gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)
+
+Before leaving for Mars, you should have: **LGM-1, open toy box, completed telescope UFO scan, installed brain machine, Neptune al[ign](https://www.ign.com/wikis/call-of-duty-black-ops-7/How_to_Get_the_LGM-1_Wonder_Weapon_in_Astra_Malorum)ed with the other required planets, and Mars coordinates entered**. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+## 4. Reach Mars and charge wisps
+
+### Activate the portal — Main
+
+1. Return to the **Machina Astralis teleporter machine**.
+2. Interact to reboot the portal.
+3. Defend it against O.S.C.A.R. and the attacking enemies until the reboot finishes.
+4. You’re transported to **Mars**. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Obtain the Ascendant Eye — Shared
+
+1. Pick up the **brain jar in the center of the arena**.
+2. Install it in the **Aegis Terminal at the top of the stairs**.
+3. Interact to establish the return portal.
+4. Interact again to play the sound that summons the flying **Ascendant Eye**.
+5. While it is flying, shoot the pylons in this order, viewed from the stairs facing the arena: **back right → back left → front right → front left → above the Aegis Terminal**.
+6. When the Eye lowers into the arena, **jump and interact** to catch it.
+7. Place it in the device on the **right side of the arena**, viewed from the stairs. [[callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Activate the antennas — Shared
+
+Use the **LGM-1** to shoot all **five pillar antennas** on Mars. Each successful activation produces a note and reveals a symbol. [callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+**Stop main-quest progression here.** Don’t do the organ symbol-order puzzle or activate the boss fight; the toy route only needs you through the Eye and antennas. [[callofduty.fandom](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)](https://callofduty.fandom.com/wiki/Astra_Malorum/Main_Quest)
+
+### Charge the eight lanterns — Toy
+
+1. Return through the portal to the observatory map.
+2. Search **Crash Site, Luminarium, Abyssal Rim, and Scholar’s Way**. Each area has **two lanterns**.
+3. Find the lantern containing a wisp.
+4. **ADS at it for about three seconds** to collect the wisp.
+5. Aim at an unlit lantern and **melee** to transfer the wisp into it.
+6. ADS at that lantern to retrieve it, then transfer it to another.
+7. Continue until the wisp has visited **all eight lanterns**.
+8. Advance the round; the lanterns now contain their own wisps.
+9. Collect **five wisps**, equip **two Shock Charges**, and return to Mars. Avoid unnecessary melee attacks because melee spends a carried wisp. [gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)
+
+## 5. Collect Caltheris and exfil
+
+### Feed the UFO — Toy
+
+1. Throw a **Shock Charge onto each of the two glowing blue dials behind the Ascendant Eye**.
+2. The UFO appears and flashes an object’s initial in Morse code.
+3. Go to the **four floating object chambers in the northeast corner of Mars**.
+4. Aim toward the requested object and **melee** to send a wisp into its chamber. [gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)
+
+| Object | Initial | Morse |
+|---|---|---|
+| Lava lamp | L | `.-..` |
+| Flamingo | F | `..-.` |
+| Spacesuit | S | `...` |
+| Toilet | T | `-` |
+
+A short flash is a dot; a long flash is a dash. [allthings](https://allthings.how/black-ops-7-zombies-astra-malorum-super-easter-egg-guide-caltheris-toy/)
+
+5. Let the object drop and the UFO collect it before attempting the next.
+6. Repeat until it has collected **all four objects**.
+7. If you waste your wisps, return for more after advancing the round.
+8. Collect the **green alien toy** dropped by the UFO. [gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)
+
+Some reports say object order isn’t required, but following the Morse code avoids unnecessary failed attempts. [gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)
+
+### Exchange and finish
+
+1. Return to **Crash Site**.
+2. Interact with the opened toy box to exchange the green alien for **Toy Caltheris**.
+3. Wait for an exfil opportunity and start it.
+4. Kill the **HVT** during the exfil sequence; Toy Caltheris appears floating in the phone booth.
+5. Successfully leave through the exfil to finish this toy objective. **You do not need to fight Caltheris.** [[gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)### 
