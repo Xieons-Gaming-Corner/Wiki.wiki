@@ -1,59 +1,89 @@
+# Cursed Relic Guide
+
+All relics below are unlocked in Cursed mode. Opening a portal starts the trial; complete the trial to unlock the relic.
+
+**Status key**
+- **Sourced:** Unlock method is documented.
+- **Partial:** An exact location, sequence, or prerequisite still needs verification.
+- **Unverified:** A complete working solution has not been verified.
+- **Trigger conflict:** Sources disagree about the unlock requirement.
+
+Grim, Sinister, and Wicked describe the relic’s category—not the minimum match tier.
+
 ## Ashes of the Damned
-<img width="940" height="491" alt="image" src="https://github.com/user-attachments/assets/0f45d5c7-ec76-4bca-b176-7669b582ea1a" />
+
+<img width="940" height="491" alt="Ashes of the Damned relic reference" src="https://github.com/user-attachments/assets/0f45d5c7-ec76-4bca-b176-7669b582ea1a" />
 
 | Relic | Steps | Portal / Result | Status |
 |---|---|---|---|
-| Lawyer’s Pen | Reach round 20. Light 3 candles with Napalm Burst ammo mod. Candle locations: farmhouse bedroom at Vandorn Farm, table in the lost cabins fog area, shelf in the Ruby Rabbit near Juggernog. | Return to Vandorn Farm; green portal on the side of the barn. | Confirmed |
-| Dragon Wings | Reach round 20. Use the jump-pad route and shoot 3 purple airborne targets in sequence. | Trial portal appears at Vandorn Farm / farmhouse side. | Confirmed |
-| Teddy Bear | Reach round 20, have Aether Shroud, and unlock the Necrofluid Gauntlet. Find the Mr. Peeks locations and collect them. | Portal opens after all required Mr. Peeks are collected. | Confirmed |
-| Vril Sphere |  |  | Missing source |
-| Samantha’s Drawing |  |  | Missing source |
-| Focusing Stone |  |  | Missing source |
-| Tranzit Bus | Reach round 60 in Tier 2 and complete a full round without firing a weapon or using melee. | Relic portal becomes active after the round challenge. | Confirmed |
-| Dragon Head | Complete the Ashes of the Damned main quest on or after round 60 in Tier 2. | Relic portal becomes active after the quest requirement. | Confirmed |
-| Blood Vials | Reach round 20 in Tier 2. Find the ringing red phone at round 20, then again at 30, 40, 50, and 60. | Final phone at round 60 activates the relic portal. | Confirmed |
+| Lawyer’s Pen — Grim | Round 20+. Light 3 candles using Napalm Burst or Molotovs: farmhouse upstairs bedside table at Vandorn Farm; southwest Lost Cabins cabin, cabinet beside the couch; Ruby Rabbit shelf near Jugger-Nog in Ashwood. | Green portal on the side of Vandorn Farm’s barn. Complete 4 waves against Shock Mimics/HVTs. | Sourced |
+| Dragon Wings — Grim | Round 20+. Take the jump pad from Vandorn Farm toward Janus Towers Plaza. During the flight, shoot the 3 purple airborne targets by the power tower, rubble, and Janus Tower. | Green portal beside the farmhouse at Vandorn Farm. Complete 4 waves; avoid power-ups because touching them damages you during the trial. | Sourced |
+| Teddy Bear — Grim | Obtain Necrofluid Gauntlet and equip Aether Shroud. While Shroud is active, shoot and retrieve 10 hidden Mr. Peeks using the Gauntlet. Locations: Vandorn silo; Janus gate toward Blackwater; Blackwater cabin toilet; broken Ashwood church wall; Rabbit Alley house corner; Zarya electricity pole; Zarya Support Systems machine; exposed Grounded Ship cabin; Lost Cabins log-house roof; east of Exit 115 diner rooftop. The Exit 115 bear requires round 20+. | Green portal at Vandorn Farm’s shed/Mystery Box building, near exfil. Complete 4 waves; each weapon shot costs 100 Essence. | Sourced |
+| Vril Sphere — Sinister | Tier I+, round 40+. Lure a Doppelghast onto a jump pad and activate it so the launch kills it. | Yellow portal at Zarya Cosmodrome near the rocket/ramp. Complete 5 waves with purchases disabled. Prepare ammo and equipment beforehand. | Sourced |
+| Samantha’s Drawing — Sinister | Feed Chompy weapons of every rarity from Common through Legendary. On round 40+, also feed it a Ray Gun or Ray Gun Mark II. The rarity donations can be made before round 40. | Portal at Zarya Cosmodrome outside Yuri’s lab. Trial disables ammo caches and Max Ammo power-ups. | Sourced trigger; Tier I minimum reported by the community guide |
+| Focusing Stone — Sinister | Tier I+, round 40+. Finish a Zursa with melee and collect its wine bottle. Earn Legendary rewards from a T.E.D.D. Task and collect the second bottle. Place both at the Blackwater Lake cabin bar; memorize and shoot the bottles in the demonstrated sequence. | Yellow portal at Zarya Cosmodrome’s Flame Trench. Complete 5 waves with Essence removed and Essence earning disabled. | Sourced |
+| Tranzit Bus / Bus — Wicked | Tier II+, round 60+. Complete a full round without firing a weapon or making a melee attack. Use traps to clear enemies. An older Game8 guide instead lists “no damage,” so sources conflict on the trigger. | Red portal beside Blackwater Lake’s boathouse, near the armor buy. Complete 6 waves where Brain-Rotted zombies must kill the enemies. | Trigger conflict |
+| Dragon Head / Dragon — Wicked | Tier II+, round 60+. Complete the Ashes main quest and defeat Veytharion at or after round 60. Prepare the quest earlier and delay the boss fight if needed. | Red portal beside the Blackwater Lake cabin near the landing pad. Complete 6 waves using explosive damage. | Sourced |
+| Blood Vials — Wicked | Tier II. Starting at round 20, answer the ringing red phone, then find and answer it again around rounds 30, 40, 50, and 60. Five successful interactions trigger the laugh. | Red portal inside the Blackwater Lake cabin. Complete 6 waves with weapon damage reduced by 50%. | Sourced; some phone spawns are reported between the expected interval rounds |
 
 ## Astra Malorum
 
+Complete Astra Malorum’s main quest beforehand to access its relic hunt.
+
 | Relic | Steps | Portal / Result | Status |
 |---|---|---|---|
-| Relic 1 | Complete Astra Malorum’s main quest first. Then begin the Cursed relic challenge at round 20. One visible step involves a round-20 pistol trial with exact-kill requirements. | Portal in the pack-a-punch room / back wall for the pistol trial. | Partial |
-| Relic 2 |  |  | Missing source |
-| Relic 3 |  |  | Missing source |
-| Relic 4 |  |  | Missing source |
-| Relic 5 |  |  | Missing source |
-| Relic 6 |  |  | Missing source |
+| Gong — Grim | Round 20+. Use Dead Wire and Tesla Storm with lightning-rod zombies to charge the 3 lights above doors in Observatory Dome, Archive/Library, and Luminarium. | Green portal outside Observatory Dome toward Stargazer’s Courtyard. Trial permits electrical damage only. | Sourced overview; exact rod-zombie positioning needs verification |
+| Seed — Grim | Round 20+. Find the special Common/grey Jäger 45. Use it to kill exactly as many zombies as the current round number—20 on round 20, for example—then switch weapons to finish the round. Avoid incidental kills from perks or ammo effects. | Green portal in Observatory Dome near the ammo cache. Complete 4 waves using the provided packed pistol; its rarity can be upgraded at the Arsenal. | Sourced |
+| Spider Fang — Sinister | Tier I+, round 40+. Weaken O.S.C.A.R., then finish it with melee while a Wisp Tea wisp is actively attacking it. Simply owning Wisp Tea is not enough. | Yellow portal at Archive of Orbis. Trial removes perks. | Sourced |
+| Matryoshka Doll — Sinister | Tier I+, round 40+. Open the Mars portal. Place C4 on each of the 3 meat piles on the Mars altar. Group zombies on the altar and detonate the charges to trigger Mr. Peeks’ laugh. | Yellow portal in Machina Astralis. Complete 5 waves where only Field Upgrade damage kills enemies. | Sourced |
+| Golden Spork — Wicked | Tier II+, round 60+. Open Mars and obtain a Mangler Cannon. Fire a blast into the portal from Mars, immediately teleport back, and stand in the ritual circle with a group of zombies so the returning blast kills them. | Red portal at Crash Site, in the first room near the GobbleGum machine. Complete 6 waves; enemies only take damage while you hip-fire. | Sourced |
+| Civil Protector Head — Wicked | Round 60+, with Tier II minimum reported by the community guide. In Museum Infinitum, use PhD Flopper explosions beneath the 4 chandeliers to extinguish their candles. The order can vary; retry next round if the sequence fails. | Red portal at Crash Site near the Rampage Inducer/behind the Mystery Box location. Complete 6 waves against sprinters. | Partial: exact chandelier order/extra setup is not consistently described |
 
 ## Totenreich
 
 | Relic | Steps | Portal / Result | Status |
 |---|---|---|---|
-| Power Switch | Find 4 deer-head trigger spots, then hit them in the required order with a tomahawk. Confirmed locations: church, left of Tier’s foot, behind spawn, dry dock crates. | Portal appears in the pet room at the final trigger site. | Confirmed |
-| Stuffed Elephant | Reach round 40 without buying any perks. Find 4 hidden Mr. Peeks eggs, which spawn HVTs at multiple map locations. | Portal behind the Juggernog machine; complete the egg-and-HVT trial to finish. | Confirmed |
-| Music Box | Use the map-based trigger chain involving sniper headshot setup and six holdout locations. | Trial/portal resolves after the final holdout location. | Confirmed |
-| Agarthan Device |  |  | Missing source |
-| Relic 5 |  |  | Missing source |
-| Relic 6 |  |  | Missing source |
+| Power Switch — Grim | Round 20+. Read the deer-head/totem clues and use Combat Axes on the associated bear-pelt triggers in the required order. Reported areas: church, Tyr’s foot, behind spawn, and dry-dock crates. Exact landmarks and clue order still need verification. | Portal at the bear-pelt wall inside Blodheim. Trial allows trap kills only. | Partial |
+| Wrestler’s Belt — Grim | A documented clue is the Mr. Peeks magazine in the lighthouse room containing the Jotunn Star. Sources advise collecting it before the Wonder Weapon. A complete working trigger was not established in the sources checked. | Portal location and unlock sequence unverified. Relic effect randomizes weapon wall buys each round. | Unverified; July reports still described the hunt as unsolved |
+| Stuffed Elephant — Sinister | Tier I+, reach round 40 without buying perks. The egg hunt belongs to the trial, rather than being an additional pre-portal trigger. | Portal on Fishery Island; the previously listed “behind Jugger-Nog” detail needs verification. Locate cursed eggs and defeat their HVTs before the timer expires. | Sourced overview; exact egg locations need verification |
+| Dancing Arnie — Sinister | Tier I+, round 40+. Place the cooking pot in Blodheim Hall; add ale, chili chunks, a red lobster/prawn from a Necropincer killed by the fire trap, and a red fish obtained through fishing. Place chili chunks before building Jotunn Star; an explosive on the Storm Bridge truck can spawn replacement chili. Feed the resulting Mr. Peeks roughly 100 nearby Jotunn Star melee kills. | Portal above Pack-a-Punch on Fishery Island. Trial permits melee damage only. | Sourced overview; exact pot/ale pickups and ingredient order need verification |
+| Agarthan Device — Wicked | Tier II+. Have a player using Richtofen. Complete his side quest: from round 15+, open the Core Foundry barrel using Melee Macchiato punches, obtain its core, and trigger the throne-room scene. Collect the hidden Mr. Peeks, helmet, and radio; after Von List’s ghost disappears, place them at the throne. | Red portal in Dry Dock. Complete 6 waves; enemies only take damage while you are standing indoors. | Partial: exact hidden-item locations/access methods need verification. Early-round access was reported despite round-60 trial scaling |
+| Music Box — Wicked | Tier II+, round 60+. Enter Tyr’s head and get 5 sniper headshot kills during one visit. Do this before the main quest’s rune/arrow step blocks the viewing opening. In co-op, a guide specifies all teammates must be present. | Red portal in Dry Dock near the fire trap/opposite Melee Macchiato. Complete 6 holdouts: Fishery Island → Tyr’s Foot → Dry Dock → Beacon Island → Eidskallen Square → Skallen Market. Follow the purple beams and activate each next holdout within 30 seconds. | Sourced; make the 5 headshots consecutive because sources differ on that requirement |
 
 ## Kowakujo
 
+**Correction:** Drumsticks and Simon Says unlock Gramophone, not Druid Stone. Druid Stone requires reaching round 20 without enemy damage.
+
 | Relic | Steps | Portal / Result | Status |
 |---|---|---|---|
-| Druid Stone | Pick up the two drumsticks, then solve the drum / Simon Says sequence. | Trial portal is by the left drum / kitchen area. | Confirmed |
-| Gramophone |  |  | Missing source |
-| Valkyrie Helmet |  |  | Missing source |
-| Film Reel |  |  | Missing source |
-| Relic 5 |  |  | Missing source |
-| Relic 6 |  |  | Missing source |
+| Druid Stone — Grim | Any Cursed tier. Reach round 20 without taking damage from enemies. Environmental damage is reported not to count. | Portal left of Wisp Tea in Flower Garden. Complete 4 waves; enemies only take damage while you are overhealed, using the Cherry Blossom Tree/overheal mechanics. | Community-sourced |
+| Gramophone — Grim | Any round, any Cursed tier. Collect drumsticks from the west-facing Gatehouse window near Speed Cola and the Workshop windows opposite the Arsenal. At the Kitchens/Flower Garden doorway, interact with the glowing drum and melee the drums to copy 3 increasingly long Simon Says sequences. | Portal beside the left drum. Complete 4 waves using sniper rifles only. | Sourced |
+| Valkyrie Helmet — Sinister | Tier I+. Obtain Nekomancer and upgrade Maneki-Neko: collect the kitchen coal/stone, matches near Double Tap, and powder from the castle ghost trap, then craft in Workshop. Use charged Nekomancer kills inside the upgraded tactical’s bubble to obtain 4 bowl shards. Reassemble them at the kitchen fireplace with a Molotov. Obtain catnip through the cat-café side quest, place the bowl on the flat rock by the courtyard tree, and feed it roughly 50 Nekomancer kills during the courtyard Assault Wave. | Portal in the Training Area/ash-pouch room. Trial causes damaging explosions when you reload. | Partial: full cat-café steps and exact round gating need verification |
+| Film Reel — Sinister | Tier I+. Pack-a-Punch 10 distinct weapons in one game. Repeated upgrades of the same weapon do not count as distinct weapons. Pack crystals can also count. | Portal in Tea Garden. Complete 5 waves using the specific scorestreak indicated for each wave. Bring substantial Salvage to craft replacements. | Sourced |
+| Mannequin Turret — Wicked | Tier II+. Reach round 60 without failing any Assault Wave defense. | Portal inside War Room. Complete the trial with passive health regeneration disabled; healing equipment/Light Mend can still help. | Sourced |
+| Dragon Egg — Wicked | Tier II+. Progress the main quest and solve the murder mystery correctly on the first attempt. Defeat Onryo and collect Path of Sorrows in the Pack-a-Punch room. Find the 3 required blue symbols; parry an Oni’s lightning attack to charge the katana, then strike each symbol in its required order. Avoid saving/quitting after the successful mystery/Onryo sequence; community reports say this can remove the symbols. | Portal upstairs in Onsen Baths. Complete 6 challenges: Assault defense, Abomination HVTs, Mr. Peeks escort, Oni parries, Doppelghast wave, then the boss fight with a 10-minute limit. | Partial: exact symbol illustrations/order still need to be added |
 
 ## Paradox Junction
 
+**Correction:** Rocket is the Grim relic. The other two are Summoning Key and Mangler Helmet.
+
 | Relic | Steps | Portal / Result | Status |
 |---|---|---|---|
-| Rocket Relic | Reach round 20 in classic Nuketown, brain rot the last dog, pet it, then deploy a dog support streak in destroyed Nuketown. | Trial portal appears in the greenhouse upstairs in past Nuketown. | Confirmed |
-| Grim relic | Complete the Nuketown dog setup and other trial conditions. | Portal appears in the green house bedroom in past Nuketown. | Partial |
-| Relic 3 |  |  | Missing source |  
+| Rocket — Grim | Any Cursed tier. On round 20+, Brain Rot a Plaguehound in classic/past Nuketown and interact to pet it. In destroyed/present Nuketown, deploy a D.A.W.G., set it to Sentry Mode, and interact to pet it. Complete both interactions; the D.A.W.G. setup can be done earlier. | Green portal upstairs in the classic green-house bedroom. Complete 4 waves by exploiting enemies’ elemental weaknesses; bring Salvage for ammo-mod changes. | Sourced |
+| Summoning Key — Sinister | Tier I+. Explode the broken chimney in destroyed Nuketown and collect the dog collar. In classic Nuketown’s yellow backyard, Brain Rot a dog; let it dig up a ball and collect the ball from its mouth. On round 40+, down yourself at the far back of the green backyard to reveal a grave, then interact with it while carrying both items. Arrange a revive beforehand. | Yellow portal beside the classic yellow house. Complete 5 timed waves, with 90 seconds per wave. | Sourced |
+| Mangler Helmet — Wicked | Tier II+. Charge the Mister Peeks Field Upgrade. In each timeline, use the Mystery Box until its relocation Mr. Peeks appears, then activate your Field Upgrade so it retrieves the dropped Peeks. Collect one in each timeline and place each on that timeline’s yellow-house mailbox. On round 60+, collect the Ultra knife from the destroyed-timeline mailbox and use it to kill the red Mimic. | Red portal at the destroyed yellow-house balcony. Complete 6 waves with reduced health and no armor. | Sourced |
 
+### Remaining Verification
+
+- Tranzit Bus: resolve conflicting trigger descriptions.
+- Civil Protector Head: verify chandelier sequence and any additional setup.
+- Power Switch: verify exact clue locations and Combat Axe trigger order.
+- Wrestler’s Belt: verify a complete working solution.
+- Stuffed Elephant: verify portal landmark and egg locations.
+- Dancing Arnie: verify ingredient pickup locations and placement order.
+- Agarthan Device: verify the 3 hidden-item locations and access methods.
+- Valkyrie Helmet: add the full cat-café sequence and verify round gating.
+- Dragon Egg: add the exact blue-symbol illustrations and strike order.
 ## Astra malorum super ee combined steps 
 <html>
 <body>
