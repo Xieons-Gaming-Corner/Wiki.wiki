@@ -287,4 +287,4 @@ Some reports say object order isn’t required, but following the Morse code avo
 2. Interact with the opened toy box to exchange the green alien for **Toy Caltheris**.
 3. Wait for an exfil opportunity and start it.
 4. Kill the **HVT** during the exfil sequence; Toy Caltheris appears floating in the phone booth.
-5. Successfully leave through the exfil to finish this toy objective. **You do not need to fight Caltheris.** [[gamerant](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)](https://gamerant.com/black-ops-7-zombies-astra-malorum-super-easter-egg-toy-caltheris/)### 
+5. Successfully leave through the exfil to finish this toy objective. **You do not need to fight Caltheris.** 
