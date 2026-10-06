@@ -84,6 +84,157 @@ Complete Astra Malorum’s main quest beforehand to access its relic hunt.
 - Agarthan Device: verify the 3 hidden-item locations and access methods.
 - Valkyrie Helmet: add the full cat-café sequence and verify round gating.
 - Dragon Egg: add the exact blue-symbol illustrations and strike order.
+
+## Super Easter Egg
+
+### Prerequisites
+
+- Complete the main quest on all 6 maps: Ashes of the Damned, Astra Malorum, Paradox Junction, Totenreich, Kowakujo, and Rex Infernus.
+- Standard, Directed, and Cursed main-quest completions count toward eligibility.
+- Return to each map and complete its separate toy quest.
+- Obtain the toy from the Twins’ Toy Box, then successfully exfil to register it.
+- Collect all 6 toys before attempting the final boss rush.
+- Cursed relic trials and Super EE toy quests are separate objectives.
+
+### Toy Checklist
+
+| Map | Toy | Objective | Status |
+|---|---|---|---|
+| Ashes of the Damned | Ol’ Tessie | Complete the map’s toy-box quest, obtain Toy Ol’ Tessie, and successfully exfil. | [ ] |
+| Astra Malorum | Caltheris | Open the toy box using Tessie’s DG-2 turret; scan the telescope UFO; progress to Mars; complete the lantern-wisp and UFO object steps; exchange the alien for Toy Caltheris; successfully exfil. | [ ] |
+| Paradox Junction | Twins | Complete the map’s toy-box quest, obtain Toy Twins, and successfully exfil. | [ ] |
+| Totenreich | Guardian | Complete the map’s toy-box quest, obtain Toy Guardian, and successfully exfil. | [ ] |
+| Kowakujo | Z-Rex | Complete the map’s toy-box quest, obtain Toy Z-Rex, and successfully exfil. | [ ] |
+| Rex Infernus | Warden | Complete the map’s toy-box quest, obtain Toy Warden, and successfully exfil. | [ ] |
+
+**Documentation status:** The Astra Malorum walkthrough is included below. The other 5 rows are completion checklists, not complete unlock walkthroughs.
+
+### Astra Malorum — Caltheris Toy
+
+#### Equipment and Preparation
+
+- Obtain the LGM-1 Wonder Weapon.
+- Unlock Pack-a-Punch and the Observatory telescope.
+- Bring explosives and an LT53 Kazimir for the toy box.
+- Later, bring 2 Shock Charges for the Mars UFO.
+- Do not save and quit during the toy quest.
+
+#### Open the Toy Box
+
+1. Find the floating toy box outside Luminarium, around the back of the Jugger-Nog area.
+2. Hit it with an explosive to move it.
+3. Find its next floating position toward spawn and hit it with another explosive.
+4. Once it reaches Crash Site near Ol’ Tessie, throw an LT53 Kazimir underneath it.
+5. The box drops to the ground but remains electrified.
+6. Go to Abyssal Rim behind Wisp Tea and look north for the floating rock outside the playable area.
+7. Hit the rock with an explosive.
+8. Run and wall-jump toward it to enter the low-gravity sequence.
+9. Collect the DG-2 Turret Barrel.
+10. Install the barrel on the back of Ol’ Tessie.
+11. Weaken O.S.C.A.R., then get the final blow with Tessie’s DG-2 turret.
+12. The electrical discharge opens the toy box.
+
+#### Scan the Telescope UFO
+
+Melee all 5 grandfather clocks in quick succession:
+
+| Area | Clock Location |
+|---|---|
+| Museum Infinitum | Behind Speed Cola |
+| Luminarium | Corner near the east entrance |
+| Archive of Orbis | Between the entrance and Stamin-Up |
+| Machina Astralis | First-floor east corner |
+| Machina Astralis | Ground floor beside the Perfusion Machine |
+
+1. Once time slows, reach the Observatory telescope within 60 seconds.
+2. Look near telescope coordinates 50, 58 for the moving UFO.
+3. Keep the crosshair on it until it stops, scans you, and flies away.
+4. If you miss it, advance the round and repeat the clock sequence.
+
+#### Progress the Main Quest to Mars
+
+1. Complete the Thurston recording, planet-code, key, brain, Archive bookshelf/bust, Neptune, planet-alignment, and Mars-coordinate steps.
+2. Reboot and defend the teleporter.
+3. Travel to Mars.
+4. Install the brain jar in the Aegis Terminal and activate the return portal.
+5. Summon and collect the Ascendant Eye.
+6. Place the Eye in its device.
+7. Shoot all 5 pillar antennas with the LGM-1.
+8. Stop main-quest progression here; the Caltheris boss fight is not required for the toy.
+
+#### Charge the Lantern Wisps
+
+1. Return to the main map.
+2. Find the 8 lanterns: 2 each in Crash Site, Luminarium, Abyssal Rim, and Scholar’s Way.
+3. Locate the lantern containing the yellow wisp.
+4. Aim down sights at it for approximately 3 seconds to collect the wisp.
+5. Aim at an unlit lantern and melee to transfer the wisp into it.
+6. Aim down sights to retrieve it again.
+7. Repeat until the wisp has visited all 8 lanterns.
+8. Advance the round.
+9. Collect 5 wisps from the now-active lanterns.
+10. Equip 2 Shock Charges and return to Mars.
+11. Avoid unnecessary melee attacks while carrying wisps; melee spends them.
+
+#### Feed the Mars UFO
+
+1. Throw a Shock Charge onto each of the 2 glowing blue dials behind the Ascendant Eye.
+2. Watch the summoned UFO’s flashing light for an object initial in Morse code.
+3. Go to the 4 floating object chambers in the northeast corner of Mars.
+4. Aim at the requested object and melee to send a wisp into its chamber.
+5. Wait for the object to drop and the UFO to collect it before attempting the next.
+6. Repeat until the UFO has collected all 4 objects.
+
+| Object | Initial | Morse Code |
+|---|---|---|
+| Lava lamp | L | `.-..` |
+| Flamingo | F | `..-.` |
+| Spacesuit | S | `...` |
+| Toilet | T | `-` |
+
+- Short flash = dot.
+- Long flash = dash.
+- Some reports say object order is optional; following the displayed code avoids unnecessary failed attempts.
+- If you run out of wisps, advance the round and collect more.
+
+#### Exchange and Exfil
+
+1. Collect the green alien toy dropped by the UFO.
+2. Return to the open toy box at Crash Site.
+3. Interact to exchange the alien for Toy Caltheris.
+4. Start an exfil when available.
+5. Kill the HVT during the exfil sequence; Toy Caltheris appears floating in the phone booth.
+6. Successfully exfil to finish the toy objective.
+
+### Final Boss Rush
+
+1. Collect and successfully exfil with all 6 toys.
+2. Return to Rex Infernus.
+3. Enter Her House.
+4. Find the shelf displaying the collected toys.
+5. When all 6 are registered, the toys glow purple.
+6. Interact with the shelf to start the boss rush.
+7. Defeat all 4 bosses in the fixed order below.
+
+| Order | Boss | Associated Map |
+|---|---|---|
+| 1 | Z-Rex | Shattered Veil |
+| 2 | The Guardian | Citadelle des Morts |
+| 3 | Caltheris the Needle | Astra Malorum |
+| 4 | The Warden | Rex Infernus |
+
+Defeating all 4 bosses completes the Super Easter Egg and ends the match.
+
+If you fail, start another Rex Infernus match and return to Her House to retry. The collected toys remain registered; the new match starts from round 1.
+
+### Remaining Documentation
+
+- Add the full Ol’ Tessie toy walkthrough for Ashes of the Damned.
+- Add the full Twins toy walkthrough for Paradox Junction.
+- Add the full Guardian toy walkthrough for Totenreich.
+- Add the full Z-Rex toy walkthrough for Kowakujo.
+- Add the full Warden toy walkthrough for Rex Infernus.
+- Verify and list the exact permanent completion rewards.
 ## Astra malorum super ee combined steps 
 <html>
 <body>
