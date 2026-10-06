@@ -73,7 +73,7 @@ Complete Astra Malorum’s main quest beforehand to access its relic hunt.
 | Summoning Key — Sinister | Tier I+. Explode the broken chimney in destroyed Nuketown and collect the dog collar. In classic Nuketown’s yellow backyard, Brain Rot a dog; let it dig up a ball and collect the ball from its mouth. On round 40+, down yourself at the far back of the green backyard to reveal a grave, then interact with it while carrying both items. Arrange a revive beforehand. | Yellow portal beside the classic yellow house. Complete 5 timed waves, with 90 seconds per wave. | Sourced |
 | Mangler Helmet — Wicked | Tier II+. Charge the Mister Peeks Field Upgrade. In each timeline, use the Mystery Box until its relocation Mr. Peeks appears, then activate your Field Upgrade so it retrieves the dropped Peeks. Collect one in each timeline and place each on that timeline’s yellow-house mailbox. On round 60+, collect the Ultra knife from the destroyed-timeline mailbox and use it to kill the red Mimic. | Red portal at the destroyed yellow-house balcony. Complete 6 waves with reduced health and no armor. | Sourced |
 
-### Remaining Verification
+## Remaining Verification
 
 - Tranzit Bus: resolve conflicting trigger descriptions.
 - Civil Protector Head: verify chandelier sequence and any additional setup.
