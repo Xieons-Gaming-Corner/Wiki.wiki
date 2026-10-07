@@ -103,7 +103,7 @@ Complete Astra Malorum’s main quest beforehand to access its relic hunt.
 | Ashes of the Damned | Ol’ Tessie | Complete the map’s toy-box quest, obtain Toy Ol’ Tessie, and successfully exfil. | [ ] |
 | Astra Malorum | Caltheris | Open the toy box using Tessie’s DG-2 turret; scan the telescope UFO; progress to Mars; complete the lantern-wisp and UFO object steps; exchange the alien for Toy Caltheris; successfully exfil. | [ ] |
 | Paradox Junction | Twins | Complete the map’s toy-box quest, obtain Toy Twins, and successfully exfil. | [ ] |
-| Totenreich | Guardian | Complete the map’s toy-box quest, obtain Toy Guardian, and successfully exfil. | [ ] |
+| Totenreich | Guardian | Complete the map’s toy-box quest, obtain Toy Guardian, and successfully exfil. | [ [kill the king](https://www.youtube.com/watch?v=jze3PLI3oO4)] |
 | Kowakujo | Z-Rex | Complete the map’s toy-box quest, obtain Toy Z-Rex, and successfully exfil. | [ ] |
 | Rex Infernus | Warden | Complete the map’s toy-box quest, obtain Toy Warden, and successfully exfil. | [ ] |
 
