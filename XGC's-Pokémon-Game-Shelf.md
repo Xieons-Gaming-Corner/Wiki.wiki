@@ -1,7 +1,10 @@
 # 🎮 XGC's Pokémon Game Shelf
+[![Discord Widget](https://discord.com/api/guilds/829181609156411463/widget.png?style=banner2)](https://discord.gg/Xieon)
+
+
 ### Supported titles • Personal collection • Community resources
 
-> Official XGC games are fully supported for services. As lead developer and a consistent presence through staff changes, Xieon’s personal game collection is considered fully official for XGC operations.
+> Official XGC games are fully supported for services. As lead developer and a consistent presence through staff changes, Xieon’s personal game collection is relevant: 
 
 ---
 
