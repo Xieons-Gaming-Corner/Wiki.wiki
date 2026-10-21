@@ -468,4 +468,27 @@ Some reports say object order isn’t required, but following the Morse code avo
 2. Interact with the opened toy box to exchange the green alien for **Toy Caltheris**.
 3. Wait for an exfil opportunity and start it.
 4. Kill the **HVT** during the exfil sequence; Toy Caltheris appears floating in the phone booth.
-5. Successfully leave through the exfil to finish this toy objective. **You do not need to fight Caltheris.** 
+5. Successfully leave through the exfil to finish this toy objective. **You do not need to fight Caltheris.**    
+
+## Totenreich -  wretlers belt checklist:
+ 
+| Done | Weapon           | Location                                                         |
+| ---- | ---------------- | ---------------------------------------------------------------- |
+| ☐    | CODA 9           | Eidskallen Landing                                               |
+| ☐    | Echo 12          | Eidskallen Landing                                               |
+| ☐    | MPC-25           | Eidskallen Square                                                |
+| ☐    | M10 Breacher     | Blodheim Hall                                                    |
+| ☐    | MXR-17           | Fishery Island                                                   |
+| ☐    | Peacekeeper Mk 1 | Eidskallen Market                                                |
+| ☐    | M8A1             | Eidskallen Stave Church                                          |
+| ☐    | Shadow SK        | Tyr’s Shoulder                                                   |
+| ☐    | RK-9             | Dry Dock                                                         |
+| ☐    | X9 Maverick      | Dry Dock                                                         |
+| ☐    | VS Recon         | Core Foundry                                                     |
+| ☐    | DS20 Mirage      | War Factory                                                      |
+| ☐    | Warden 309       | Tyr’s Foot                                                       |
+| ☐    | XM325            | Beacon Island                                                    |
+| ☐    | M34 Novaline     | Von List’s Castle — secret room accessed through Tyr’s Head      |
+| ☐    | AK-27            | Ava’s Room — secret room accessed through Tyr’s Head             |
+| ☐    | Dravec 45        | Requiem Sacrifice Room — secret room accessed through Tyr’s Head |
+| ☐    | Jotunn Star      | Wonder Weapon quest or Mystery Box                               | 
