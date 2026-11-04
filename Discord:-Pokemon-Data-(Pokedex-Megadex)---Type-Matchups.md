@@ -9,7 +9,13 @@ Look up regular and Mega Pokémon and check type advantages with two commands.
 1. Enter `/pokedex`.
 2. Choose `is_mega`:
    - **Yes — Mega Pokémon** for Mega entries.
+   - *replicate command result* ``/pokedex is_mega: Yes — Mega Pokémon pokemon: Mega Abomasnow``
+   - - <img width="409" height="256" alt="image" src="https://github.com/user-attachments/assets/e05602b2-06f6-4540-864d-58f2e2cf7900" />
+
    - **No — Regular Pokémon** for regular entries.
+   - *replicate command result* ``/pokedex is_mega: No — Regular Pokémon pokemon: Missingno``
+   - - <img width="412" height="378" alt="image" src="https://github.com/user-attachments/assets/83eb8cfe-1046-4655-b25e-b55d2a0bc9b9" />
+
 3. Type in `pokemon` and select a suggestion, or enter a supported name or number.
 4. Submit the command.
 
@@ -74,6 +80,10 @@ Mega responses automatically disappear after **30 seconds**.
 Entry availability depends on the configured datasets. A missing normal image may fall back to the XGC logo; an unavailable shiny image may be omitted.
 
 ## `/typechart` — Type Advantages and Matchups
+*replicate command result:* ``/typechart type1: Fire type2: Water``
+
+<img width="393" height="454" alt="image" src="https://github.com/user-attachments/assets/cc492320-00c2-47d5-baae-d5b9c0bae292" />
+
 
 Use `/typechart` for both defensive matchups and offensive coverage. This replaces the separate `/type_matchup` command.
 
