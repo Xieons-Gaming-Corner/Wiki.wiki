@@ -1,66 +1,67 @@
 # XGC Pokémon Commands
 
-Look up Pokémon, browse Mega Evolutions, and check type advantages directly in Discord.
+Look up regular and Mega Pokémon and check type advantages with two commands.
 
 ## `/pokedex` — Regular and Mega Pokémon
-
-The Pokédex now combines regular Pokémon and Mega Pokémon in one command.
 
 ### How to use it
 
 1. Enter `/pokedex`.
-2. Set `is_mega`:
-   - **Yes — Mega Pokémon:** Search the Mega Pokémon dataset.
-   - **No — Regular Pokémon:** Search the regular Pokédex CSV.
-3. Start typing in `pokemon` and select a suggestion, or enter a supported lookup manually.
-4. Submit the command to display the Pokémon’s details.
+2. Choose `is_mega`:
+   - **Yes — Mega Pokémon** for Mega entries.
+   - **No — Regular Pokémon** for regular entries.
+3. Type in `pokemon` and select a suggestion, or enter a supported name or number.
+4. Submit the command.
 
-Choose the Mega option before typing the Pokémon name. Suggestions switch based on that selection. If you change the option, select a matching Pokémon again.
+Choose Yes or No first: autocomplete switches between the Mega dataset and the regular Pokédex. If you change the selection, choose a matching Pokémon again.
 
-### Regular Pokémon lookup
+### Regular Pokémon
 
-Choose **No — Regular Pokémon** to search by full name or National Dex number.
+Select **No — Regular Pokémon** to search by full name or National Dex number.
 
 Accepted examples:
 
-- `Gastly`
-- `92`
-- `0092`
-- `#0092`
-- `MissingNo.` or `missingno`
-- `0`, `0000`, or `#0000` for MissingNo
+```text
+Gastly
+92
+0092
+#0092
+MissingNo.
+missingno
+0
+0000
+#0000
+```
 
-Names ignore capitalization, accents, punctuation, and supported gender symbols. Partial names help filter autocomplete suggestions; manually submitted names must match a complete normalized name.
+Names ignore capitalization, accents, punctuation, and supported gender symbols. Partial names filter autocomplete; manually entered names must match a complete normalized name.
 
-The regular Pokémon embed includes:
+The regular embed displays:
 
 - Pokémon name and National Dex number
-- Type emojis
-- Generation and special form
-- Defensive weaknesses, resistances, immunities, and neutral matchups
+- Type emojis, generation, and special form
+- Weaknesses, resistances, immunities, and neutral incoming damage
 - Normal thumbnail and shiny image when available
 
-Numeric lookups return the first CSV entry for that Dex number. Select a separately named form through autocomplete to look it up by its name. Identical names are not unique form identifiers.
+Numeric searches return the first CSV row for that Dex number. Separately named forms can be selected by name through autocomplete; identical names do not uniquely identify different forms.
 
-Regular Pokédex responses automatically disappear after **60 seconds**.
+Regular responses automatically disappear after **60 seconds**.
 
-### Mega Pokémon lookup
+### Mega Pokémon
 
-Choose **Yes — Mega Pokémon**, then select a Mega name such as `Mega Charizard X` or `Mega Mawile`.
+Select **Yes — Mega Pokémon**, then select a Mega name such as `Mega Charizard X` or `Mega Mawile`.
 
-Mega autocomplete uses the configured Mega dataset. Search by Mega name rather than a National Dex number so forms such as Charizard X and Charizard Y remain distinct.
+Mega searches use names rather than National Dex numbers so different Mega forms remain distinct.
 
-The Mega Pokémon embed includes:
+The Mega embed displays:
 
-- Mega Pokémon name and description
-- Type emojis
-- Ability and stats
-- Evolution Stone / Orb, with its configured emoji when available
+- Mega name and description
+- Type emojis, ability, and stats
+- Evolution Stone / Orb and its configured emoji when available
 - Mega thumbnail and configured shiny image when available
 
 Mega responses automatically disappear after **30 seconds**.
 
-### Example option selections
+### Example selections
 
 | Lookup | `is_mega` | `pokemon` |
 | --- | --- | --- |
@@ -70,18 +71,16 @@ Mega responses automatically disappear after **30 seconds**.
 | Mega Charizard X | Yes — Mega Pokémon | `Mega Charizard X` |
 | Mega Mawile | Yes — Mega Pokémon | `Mega Mawile` |
 
-Availability depends on the entries configured in the bot’s datasets. Missing image files do not add new Pokémon entries; unavailable normal images may fall back to the XGC logo, and unavailable shiny images may be omitted.
+Entry availability depends on the configured datasets. A missing normal image may fall back to the XGC logo; an unavailable shiny image may be omitted.
 
-## `/typechart` — Type Advantages and Offensive Coverage
+## `/typechart` — Type Advantages and Matchups
 
-Check both incoming damage and offensive coverage for one or two types.
+Use `/typechart` for both defensive matchups and offensive coverage. This replaces the separate `/type_matchup` command.
 
 ### Options
 
 - `type1`: Required first type.
-- `type2`: Optional second type; leave it blank for a single type.
-
-Example selections:
+- `type2`: Optional second type. Leave it blank for a single-type lookup.
 
 ```text
 /typechart type1:Fire
@@ -89,68 +88,49 @@ Example selections:
 /typechart type1:Ghost type2:Poison
 ```
 
-### Defense: damage you receive
+### Defense — Damage You Receive
 
-The defensive fields show how attacks of each type affect the selected typing:
+| Field | Meaning |
+| --- | --- |
+| Weak To | Incoming attacks deal 2× or 4× damage. |
+| Resistant To | Incoming attacks deal ½× or ¼× damage. |
+| Immune To | Incoming attacks deal 0× damage. |
+| Neutral Incoming Damage | Incoming attacks deal 1× damage. |
 
-- **Weak To:** Incoming attacks deal 2× or 4× damage.
-- **Resistant To:** Incoming attacks deal ½× or ¼× damage.
-- **Immune To:** Incoming attacks deal 0× damage.
-- **Neutral Incoming Damage:** Incoming attacks deal 1× damage.
+For two types, the bot multiplies the incoming effectiveness against both types. Repeating the same type treats it as one type, rather than applying it twice.
 
-For dual typings, the bot multiplies the defensive effectiveness against both types. Selecting the same type twice treats it as a single type rather than applying it twice.
+### Offense — Your Best Selected Move Type
 
-### Offense: your best selected move type
+Offensive coverage compares moves of the selected types against each single-type target. When two types are selected, the bot reports the better effectiveness of the two.
 
-The offensive fields compare moves of your selected types against each single-type target. If you choose two types, the bot reports whichever selected move type has the better effectiveness against that target.
+| Field | Meaning |
+| --- | --- |
+| Strong Against — Offensive Coverage | At least one selected move type deals 2× damage. |
+| Neutral Offensive Coverage | The best selected move type deals 1× damage. |
+| Resisted Offensive Coverage | The best selected move type deals ½× damage. |
+| Cannot Hit With Either Selected Type | All selected move types deal 0× damage. |
 
-- **Strong Against — Offensive Coverage:** At least one selected move type deals 2× damage.
-- **Neutral Offensive Coverage:** The best selected move type deals 1× damage.
-- **Resisted Offensive Coverage:** The best selected move type deals ½× damage.
-- **Cannot Hit With Either Selected Type:** All selected move types deal 0× damage.
+For a one-type lookup, the final field means that the one selected move type cannot hit the target.
 
-This is type-based coverage, not a calculation using a Pokémon’s actual moveset. For a one-type lookup, the final field means that the one selected move type cannot hit the target.
+This is type-based coverage, not a check of a Pokémon’s actual moveset. Offensive targets are single types, not specific dual-type opponents.
 
-Offensive coverage checks single-type targets only. It does not calculate damage against a specific dual-type opponent.
-
-## `/type_matchup` — Defensive Matchups Only
-
-Use this command when you only want to check incoming damage.
-
-### Options
-
-- `type_1`: Required primary type.
-- `type_2`: Optional second type.
-
-Example selections:
-
-```text
-/type_matchup type_1:Water
-/type_matchup type_1:Fire type_2:Flying
-```
-
-It displays weaknesses, resistances, immunities, and neutral incoming damage without the offensive coverage fields.
-
-Type names are case-insensitive. Leave the second option blank for a single type. Repeating the same type does not double its effects.
-
-## Damage Multiplier Key
+### Damage Multiplier Key
 
 | Multiplier | Meaning |
 | --- | --- |
 | 0× | Immune |
-| ¼× | Takes one-quarter damage |
-| ½× | Takes half damage |
+| ¼× | One-quarter damage |
+| ½× | Half damage |
 | 1× | Neutral effectiveness |
 | 2× | Super effective |
 | 4× | Double weakness from a dual typing |
 
-## Type Calculation Limits
+### Calculation Limits
 
-The commands use the configured standard 18-type chart. They do not apply abilities, held items, weather, special battle effects, or Terastallization rules.
-
-An emoji existing in the master library does not automatically make it a supported matchup type. Stellar, Wind, and Mystery Tera emojis are not additional types in this calculation chart.
-
-Regular Pokédex entries include defensive matchup fields. The current Mega embed displays Mega details and images; use `/typechart` or `/type_matchup` to check its typing separately.
+- Uses the configured standard 18-type chart.
+- Does not apply abilities, held items, weather, special battle effects, or Terastallization rules.
+- Stellar, Wind, and Mystery Tera emojis do not add supported types to the matchup calculator.
+- Regular Pokédex embeds include defensive matchup fields. For Mega entries, use `/typechart` with the displayed typing to check matchups separately.
 
 ## Join Xieon’s Gaming Corner
 
